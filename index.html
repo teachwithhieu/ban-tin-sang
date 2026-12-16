@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chào buổi sáng</title>
+<meta name="claude:search" content="Trang bản tin buổi sáng dạng video dọc, cập nhật mỗi ngày. Trang đầu phát bản tin mới nhất với danh sách 10 tiêu đề, bên dưới là kho các bản tin những ngày trước để xem lại. Giống một bản tin chào buổi sáng cá nhân.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff4e0,#1a1206);--ink:light-dark(#2a1a05,#fdf1dc);--sun:#ff8a00;--soft:light-dark(#ffe2b3,#3a2608)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+header{background:var(--sun);color:#2a1a05;padding:28px 20px 22px;text-align:center}
+h1{margin:0;font-size:42px;line-height:1.05;font-weight:800}
+header p{margin:8px 0 0;font-size:17px}
+main{max-width:1100px;margin:0 auto;padding:20px 16px 20px;display:grid;gap:24px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:820px){main{grid-template-columns:minmax(0,420px) minmax(0,1fr);align-items:start}}
+.player{position:relative;border-radius:18px;overflow:hidden;background:#000;aspect-ratio:9/16;max-height:78vh;margin:0 auto;width:100%}
+video{width:100%;height:100%;display:block;object-fit:contain}
+#go{position:absolute;inset:0;margin:auto;width:150px;height:150px;border-radius:50%;border:0;background:var(--sun);color:#2a1a05;font:800 22px "Be Vietnam Pro",sans-serif;cursor:pointer;box-shadow:0 8px 30px rgba(0,0,0,.4)}
+#go.snd{width:auto;height:auto;inset:auto 0 18px 0;padding:14px 22px;border-radius:30px;font-size:20px}
+#go:focus-visible{outline:4px solid #fff}
+h2{margin:0 0 10px;font-size:24px}
+ol{margin:0;padding-left:1.4em}li{padding:8px 0;border-bottom:1px solid var(--soft)}
+#arch{max-width:1100px;margin:0 auto;padding:0 16px 40px}
+#days{display:flex;flex-wrap:wrap;gap:10px}
+#days button{min-height:44px;padding:8px 16px;border-radius:22px;border:2px solid var(--sun);background:transparent;color:var(--ink);font:700 16px "Be Vietnam Pro",sans-serif;cursor:pointer}
+#days button[aria-current=true]{background:var(--sun);color:#2a1a05}
+#back{display:none;margin-top:8px;min-height:44px;padding:8px 16px;border-radius:22px;border:0;background:var(--ink);color:var(--bg);font:700 16px "Be Vietnam Pro",sans-serif;cursor:pointer}
+</style></head><body>
+<header><h1>Chào buổi sáng anh Hieu</h1><p id="d">Bản tin mới nhất</p><button id="back">Về bản tin mới nhất</button></header>
+<main>
+<div class="player"><video id="v" playsinline webkit-playsinline preload="auto" controls autoplay></video><button id="go" aria-label="Phát bản tin">▶ Phát</button></div>
+<section><h2 id="h">10 tin hôm nay</h2><ol id="list"></ol></section>
+</main>
+<section id="arch"><h2>Các bản tin trước</h2><div id="days"></div></section>
+<script>{
+const $=i=>document.getElementById(i),v=$('v'),go=$('go');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let A=[];
+const show=(k,auto)=>{const e=A[k];if(!e)return;v.src=e.file;$('d').textContent='Bản tin ngày '+e.label;$('h').textContent=k===0?'10 tin mới nhất':'10 tin ngày '+e.label;$('list').innerHTML=e.titles.map(t=>'<li>'+esc(t)+'</li>').join('');$('back').style.display=k===0?'none':'inline-block';document.querySelectorAll('#days button').forEach((b,i)=>b.setAttribute('aria-current',String(i===k)));go.style.display='block';if(auto)autoStart()};
+const autoStart=()=>{v.muted=false;v.play().then(()=>{go.style.display='none'}).catch(()=>{v.muted=true;v.play().then(()=>{go.textContent='🔊 Chạm để bật tiếng';go.classList.add('snd');go.style.display='block'}).catch(()=>{})})};
+const unmute=()=>{if(v.muted){v.muted=false;v.currentTime=0;v.play().catch(()=>{});go.style.display='none';go.textContent='▶ Phát';go.classList.remove('snd')}};
+document.addEventListener('pointerdown',unmute,{capture:true});
+fetch('archive.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{A=j.sort((a,b)=>b.date.localeCompare(a.date));$('days').innerHTML=A.map((e,i)=>'<button data-i="'+i+'">'+esc(e.label)+'</button>').join('');show(0,true)}).catch(()=>{$('d').textContent='Chưa tải được bản tin'});
+$('days').addEventListener('click',e=>{const b=e.target.closest('button');if(b){show(+b.dataset.i,false);scrollTo({top:0,behavior:'smooth'})}});
+$('back').addEventListener('click',()=>show(0,false));
+go.addEventListener('click',()=>{if(v.muted&&!v.paused)return;v.muted=false;v.play().then(()=>go.style.display='none').catch(()=>{})});
+v.addEventListener('play',()=>{if(!v.muted)go.style.display='none'});
+}</script>
+</body></html>
