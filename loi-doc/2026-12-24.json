@@ -1,0 +1,56 @@
+{
+ "slides": [
+  {
+   "anh": "loi-doc/2026-12-24/01.png",
+   "loi": "Chào buổi sáng anh Hieu. Hôm nay là thứ Năm, ngày hai mươi bốn tháng mười hai. Đây là mười tin đáng chú ý nhất trong hai mươi bốn giờ qua, kèm đánh giá ảnh hưởng tới công việc của anh trong sáu đến mười hai tháng tới. Hôm nay có một tin lớn về tuyển sinh lớp mười."
+  },
+  {
+   "anh": "loi-doc/2026-12-24/02.png",
+   "loi": "Tin thứ nhất, tin quan trọng. Bộ Giáo dục và Đào tạo đã ban hành Thông tư một trăm mười ba năm hai nghìn không trăm hai mươi sáu về tiếp nhận học sinh đầu cấp, thay cho Thông tư ba mươi năm hai nghìn không trăm hai mươi bốn. Tuyển sinh lớp mười có ba phương thức: xét tuyển, thi tuyển, hoặc kết hợp cả hai. Nếu thi thì chỉ hai môn Toán và Ngữ văn. Điểm khuyến khích tối đa một điểm. Học sinh từ trường có yếu tố nước ngoài được xét như trường hợp đặc biệt. Với anh, phụ huynh lớp tám và lớp chín sẽ hỏi về lộ trình chuyển sang trường công lập, nên cần một tài liệu tư vấn rõ ràng ngay trong học kỳ hai."
+  },
+  {
+   "anh": "loi-doc/2026-12-24/03.png",
+   "loi": "Tin thứ hai, cũng quan trọng. Sáng hôm qua, tại Nhà Quốc hội, hội nghị toàn quốc bàn việc nâng tầm phong trào Bình dân học vụ số. Tổng Bí thư, Chủ tịch nước Tô Lâm yêu cầu phong trào góp phần thực chất vào năng suất lao động quốc gia. Năng lực số giờ được xem là nhiệm vụ phát triển con người Việt Nam. Với anh, năng lực số và trí tuệ nhân tạo sẽ vào kế hoạch năm học tới, và đây là cơ hội để môn Tin học và Thiết kế của chương trình trung học cơ sở quốc tế đi đầu ở trường."
+  },
+  {
+   "anh": "loi-doc/2026-12-24/04.png",
+   "loi": "Tin thứ ba. Báo Giáo dục và Thời đại số ra hôm qua nêu chủ trương giảm kiêm nhiệm để giáo viên tập trung vào giảng dạy, cùng với hoàn thiện vị trí việc làm theo Kết luận một trăm linh bảy để đánh giá đúng năng lực nhà giáo. Bộ cũng yêu cầu các địa phương báo cáo nhu cầu biên chế trước ngày hai mươi ba tháng mười hai. Với anh, số liệu dạy thay và kiêm nhiệm mà anh đang theo dõi chính là bằng chứng tốt khi đề xuất thêm trợ lý điều phối."
+  },
+  {
+   "anh": "loi-doc/2026-12-24/05.png",
+   "loi": "Tin thứ tư. Sở Giáo dục và Đào tạo Thành phố Hồ Chí Minh đã tiễn bốn trăm tám mươi bốn học sinh dự kỳ thi học sinh giỏi quốc gia, diễn ra ngày ba mươi và ba mươi mốt tháng mười hai, với mười hai môn, trong đó có Tin học. Phó Giám đốc Nguyễn Bảo Quốc khuyên các em ôn lại kiến thức đã có thay vì cố học thêm nhiều. Đây là mốc tham chiếu để anh xây đội Tin học và Robotics có thể cạnh tranh ở cấp thành phố."
+  },
+  {
+   "anh": "loi-doc/2026-12-24/06.png",
+   "loi": "Tin thứ năm, quan trọng. Tổ chức TUMO và Anthropic thí điểm một năm dự án Colearner ở các trường công tại Porto Alegre, Brazil. Học sinh giải phương trình và giải thích cách làm cho một bạn học trí tuệ nhân tạo tên Colo. Bạn này đôi khi làm sai để các em phải phát hiện. Ấn Độ sẽ thí điểm từ quý một năm hai nghìn không trăm hai mươi bảy. Mô hình trí tuệ nhân tạo mắc lỗi để học sinh sửa rất hợp với kỹ năng tư duy và tiêu chí đánh giá của chương trình trung học cơ sở quốc tế, anh có thể thử ngay trong môn Thiết kế."
+  },
+  {
+   "anh": "loi-doc/2026-12-24/07.png",
+   "loi": "Tin thứ sáu. Thống đốc bang New York ký hai luật về trí tuệ nhân tạo: bắt buộc gắn nhãn nguồn gốc cho ảnh, âm thanh và video do trí tuệ nhân tạo tạo ra, và công khai tóm tắt dữ liệu huấn luyện. Tin này hiện mới thấy ở một nguồn tổng hợp. Xu hướng minh bạch đang rõ dần, nên đưa quy tắc ghi nguồn khi dùng trí tuệ nhân tạo vào chính sách học thuật của trường."
+  },
+  {
+   "anh": "loi-doc/2026-12-24/08.png",
+   "loi": "Tin thứ bảy. Một bản của thư viện Python tên PyMilvus bị chèn mã độc và nằm trên kho PyPI khoảng ba mươi phút. Mã này nhắm vào token của các công cụ lập trình bằng trí tuệ nhân tạo và thông tin đăng nhập đám mây. Tin này mới thấy ở một nguồn tổng hợp. Anh dùng Python và công cụ lập trình trí tuệ nhân tạo hằng ngày, nên khóa phiên bản thư viện trong các dự án của mình."
+  },
+  {
+   "anh": "loi-doc/2026-12-24/09.png",
+   "loi": "Tin thứ tám. Sáng hôm qua, Thủ tướng Lê Minh Hưng có bài giảng cho các Ủy viên dự khuyết Trung ương khóa mười bốn về nâng cao hiệu quả điều hành để tăng trưởng nhanh và bền vững. Mục tiêu tăng trưởng năm hai nghìn không trăm hai mươi bảy là từ mười phần trăm trở lên. Kinh tế tăng nhanh giữ nhu cầu trường tư và trường quốc tế ở mức cao, nhưng cạnh tranh tuyển nhân sự giỏi cũng sẽ gắt hơn."
+  },
+  {
+   "anh": "loi-doc/2026-12-24/10.png",
+   "loi": "Tin thứ chín. Cơ quan khí tượng dự báo hiện tượng El Niño mạnh đến rất mạnh từ tháng một đến tháng ba năm sau, với xác suất tám mươi mốt phần trăm, và yêu cầu chuẩn bị cho kịch bản xấu nhất của mùa khô. Nắng nóng sẽ ảnh hưởng tới hoạt động ngoài trời và các câu lạc bộ, nên tính trước lịch và không gian dự phòng cho học kỳ hai."
+  },
+  {
+   "anh": "loi-doc/2026-12-24/11.png",
+   "loi": "Tin thứ mười, tin thế giới. Ông Trump nói chưa có kế hoạch ngay với Iran nhưng cảnh báo Mỹ có thể hành động. Một tàu chở khí hóa lỏng của Qatar trúng vật thể lạ ở vùng Vịnh, thủy thủ không ai bị thương. Ở Ukraine, Nga không kích Kyiv và Zaporizhzhia, còn vòng đàm phán ba bên dự kiến diễn ra sau Tết dương lịch. Giá năng lượng và vé máy bay có thể biến động, nên theo dõi chi phí chuyến học tập Nhật Bản năm sau."
+  },
+  {
+   "anh": "loi-doc/2026-12-24/12.png",
+   "loi": "Ba việc đề xuất cho hôm nay. Một, tự làm: đọc Điều mười bốn của Thông tư một trăm mười ba và soạn một trang hỏi đáp cho phụ huynh lớp tám và lớp chín. Hai, tự làm: thử một hoạt động trí tuệ nhân tạo cố tình làm sai, theo kiểu Colearner, trong môn Thiết kế. Ba, giao việc: nhờ bộ phận công nghệ thông tin rà các máy dạy học, khóa phiên bản thư viện Python và đổi token nếu cần."
+  },
+  {
+   "anh": "loi-doc/2026-12-24/13.png",
+   "loi": "Đó là bản tin sáng nay. Chúc anh Hieu một ngày thứ Năm làm việc hiệu quả và một mùa Giáng sinh vui vẻ. Hẹn gặp anh vào sáng mai."
+  }
+ ]
+}
