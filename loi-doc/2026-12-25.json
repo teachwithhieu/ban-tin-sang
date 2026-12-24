@@ -1,0 +1,185 @@
+{
+ "ngay": "2026-12-25",
+ "slides": [
+  {
+   "loai": "mo-dau",
+   "so": null,
+   "tieu_de": "Chào buổi sáng – 25/12/2026",
+   "y_chinh": [
+    "10 tin trong 24 giờ qua",
+    "Giáo dục, AI, kinh tế, thế giới",
+    "3 việc nên làm hôm nay"
+   ],
+   "nhan": "",
+   "uu_tien": false,
+   "nguon": "",
+   "loi": "Chào buổi sáng anh Hieu. Hôm nay là thứ Sáu, ngày hai mươi lăm tháng mười hai, cũng là ngày Giáng sinh. Mời anh nghe mười tin quan trọng trong hai mươi bốn giờ qua, cùng ba việc nên làm hôm nay."
+  },
+  {
+   "loai": "tin",
+   "so": 1,
+   "tieu_de": "Bộ GD&ĐT chốt 10 nhiệm vụ trọng tâm 2027",
+   "y_chinh": [
+    "Bộ trưởng nêu 5 chuyển đổi tư duy",
+    "Từ “đủ chỗ học” sang “cơ hội học công bằng, có chất lượng”",
+    "Ưu tiên đủ giáo viên theo cấp, môn, địa phương"
+   ],
+   "nhan": "MOET",
+   "uu_tien": true,
+   "nguon": "Báo SGGP, 09:29 ngày 24/12",
+   "loi": "Tin thứ nhất. Sáng hôm qua, Bộ Giáo dục và Đào tạo tổng kết năm hai nghìn không trăm hai mươi sáu và chốt mười nhiệm vụ trọng tâm cho năm hai nghìn không trăm hai mươi bảy. Bộ trưởng Hoàng Minh Sơn nêu năm chuyển đổi tư duy, trong đó chuyển từ đủ chỗ học sang bảo đảm cơ hội học tập công bằng và có chất lượng, và nhấn mạnh việc bảo đảm đủ giáo viên theo cấp học, môn học và địa phương. Với anh, đây là khung ưu tiên của cả năm tới, nên dùng để soi lại kế hoạch học thuật và tuyển dụng của trường."
+  },
+  {
+   "loai": "tin",
+   "so": 2,
+   "tieu_de": "Phó Thủ tướng: chính sách thi cử phải ổn định",
+   "y_chinh": [
+    "SGK đến trường trước 15/8/2027",
+    "Quy chế thi tốt nghiệp THPT 2027 ban hành tháng 1/2027",
+    "Giáo viên nghỉ việc giảm gần 36% sau hai năm học"
+   ],
+   "nhan": "MOET",
+   "uu_tien": true,
+   "nguon": "Báo SGGP, 13:46 ngày 24/12",
+   "loi": "Tin thứ hai. Phó Thủ tướng Lê Tiến Châu yêu cầu chính sách thi cử phải ổn định. Sách giáo khoa phải đến mọi trường trước ngày mười lăm tháng tám năm hai nghìn không trăm hai mươi bảy, quy chế thi tốt nghiệp trung học phổ thông năm hai nghìn không trăm hai mươi bảy sẽ ban hành trong tháng một. Số giáo viên biên chế nghỉ việc đã giảm gần ba mươi sáu phần trăm sau hai năm học. Với anh, quy chế thi tháng một là mốc cần theo dõi để tư vấn cho học sinh khối mười hai đang học song song chương trình Việt Nam."
+  },
+  {
+   "loai": "tin",
+   "so": 3,
+   "tieu_de": "AI trong trường học: phục vụ dạy và học, không chạy theo công nghệ",
+   "y_chinh": [
+    "Diễn đàn quản trị trường học thời AI tại TP.HCM",
+    "Thông tư 18/2026: khung năng lực số cho giáo viên, cán bộ quản lý",
+    "Một trường: 87% giáo viên có chứng chỉ Gemini cho nhà giáo"
+   ],
+   "nhan": "AI",
+   "uu_tien": true,
+   "nguon": "Báo SGGP, 14:47 ngày 24/12",
+   "loi": "Tin thứ ba. Tại một diễn đàn ở Thành phố Hồ Chí Minh về quản trị trường học thời trí tuệ nhân tạo, Bộ Giáo dục và Đào tạo, UNICEF và Cambridge cùng nhấn mạnh trí tuệ nhân tạo phải phục vụ chất lượng dạy và học, hiệu trưởng phải đánh giá tác động và đặt quy định sử dụng. Bài viết nhắc Thông tư mười tám năm hai nghìn không trăm hai mươi sáu về khung năng lực số cho giáo viên và cán bộ quản lý. Trường Victoria cho biết tám mươi bảy phần trăm giáo viên đã có chứng chỉ Gemini cho nhà giáo, và kỳ vọng trợ lý ảo giúp mỗi giáo viên tiết kiệm hơn mười giờ mỗi tuần. Đây là chuẩn tham chiếu trực tiếp cho kế hoạch năng lực số của đội ngũ M Y P mà anh đang điều phối."
+  },
+  {
+   "loai": "tin",
+   "so": 4,
+   "tieu_de": "TP.HCM: lớp 10 công lập 2027 thi Văn, Toán, Anh",
+   "y_chinh": [
+    "Đề xuất giữ tiếng Anh là môn thứ ba năm thứ ba liên tiếp",
+    "Dự kiến thi ngày 1–2/6/2027",
+    "Kế hoạch tuyển sinh trước 31/3/2027"
+   ],
+   "nhan": "MOET",
+   "uu_tien": false,
+   "nguon": "Báo SGGP, 17:30 ngày 24/12",
+   "loi": "Tin thứ tư. Sở Giáo dục và Đào tạo Thành phố Hồ Chí Minh đã trình Ủy ban Nhân dân thành phố phương án thi lớp mười công lập năm học hai nghìn không trăm hai mươi bảy đến hai nghìn không trăm hai mươi tám: thi Ngữ văn, Toán và tiếng Anh, dự kiến vào ngày một và hai tháng sáu năm hai nghìn không trăm hai mươi bảy, kế hoạch tuyển sinh ban hành trước ngày ba mươi mốt tháng ba. Với anh, phụ huynh khối chín sẽ cân nhắc giữa trường công và lộ trình I B, nên đây là thời điểm tốt để chuẩn bị thông điệp tư vấn chuyển cấp."
+  },
+  {
+   "loai": "tin",
+   "so": 5,
+   "tieu_de": "Dạy học 2 buổi/ngày ở TP.HCM: AI, STEM, tiếng Anh lấp thời khóa biểu",
+   "y_chinh": [
+    "Khảo sát nhu cầu, phụ huynh tự nguyện",
+    "Thiếu phòng học, phải dùng phòng chức năng",
+    "Nhiều trường bỏ chương trình thu phí"
+   ],
+   "nhan": "MOET",
+   "uu_tien": false,
+   "nguon": "Báo SGGP, 05:00 ngày 25/12",
+   "loi": "Tin thứ năm. Sáng nay, báo Sài Gòn Giải Phóng cho biết các trường ở Thành phố Hồ Chí Minh đang tổ chức dạy học hai buổi một ngày theo nhu cầu thực tế và trên tinh thần tự nguyện. Nhiều trường thiếu phòng nên phải dùng phòng âm nhạc, mỹ thuật, tin học làm lớp học. Một hiệu trưởng cho biết các chương trình thu phí gần như đã dừng, thay vào đó là trí tuệ nhân tạo, STEM và tiếng Anh. Với anh, trường công đang tiến gần hơn tới mảng STEM và trí tuệ nhân tạo, nên khác biệt của trường quốc tế phải nằm ở chiều sâu chương trình, không chỉ ở môn học."
+  },
+  {
+   "loai": "tin",
+   "so": 6,
+   "tieu_de": "Tuyển sinh đại học 2027: tinh gọn phương thức",
+   "y_chinh": [
+    "Thông tư 95/2026: tối đa 5 phương thức mỗi trường",
+    "Mỗi ngành tối đa 3 phương thức năm 2027, còn 2 từ 2028",
+    "NEU nâng ngưỡng SAT từ 1.200 lên 1.300"
+   ],
+   "nhan": "MOET",
+   "uu_tien": true,
+   "nguon": "Giáo dục Việt Nam, 06:20 ngày 24/12",
+   "loi": "Tin thứ sáu. Theo Thông tư chín mươi lăm năm hai nghìn không trăm hai mươi sáu, mỗi trường đại học được dùng tối đa năm phương thức xét tuyển, mỗi ngành tối đa ba phương thức trong năm hai nghìn không trăm hai mươi bảy và còn hai từ năm hai nghìn không trăm hai mươi tám. Đại học Kinh tế Quốc dân nâng ngưỡng SAT từ một nghìn hai trăm lên một nghìn ba trăm, Đại học Bách khoa Hà Nội tách SAT thành phương thức riêng. Với anh, học sinh D P muốn học đại học trong nước cần được tư vấn sớm vì đường xét bằng chứng chỉ quốc tế đang hẹp lại."
+  },
+  {
+   "loai": "tin",
+   "so": 7,
+   "tieu_de": "Trường chuyên: tài năng cần nền giáo dục toàn diện",
+   "y_chinh": [
+    "Dự thảo quy chế trường THPT chuyên: mô hình 3 tầng",
+    "Không cắt giờ chương trình chung để dạy nâng cao",
+    "Tối đa 2 buổi/ngày"
+   ],
+   "nhan": "MOET",
+   "uu_tien": false,
+   "nguon": "Giáo dục Việt Nam, 06:30 ngày 24/12",
+   "loi": "Tin thứ bảy. Hiệu trưởng trường chuyên Lam Sơn, Thanh Hóa, nhận định dự thảo quy chế trường trung học phổ thông chuyên đi theo mô hình ba tầng: giáo dục toàn diện, nhóm chuyên rộng và chuyên sâu theo môn. Dự thảo không cho cắt giờ chương trình chung để dạy nâng cao và giới hạn tối đa hai buổi một ngày. Với anh, tư duy nền rộng trước, chuyên sâu sau khá gần triết lý I B, có thể dùng làm điểm nối khi giải thích chương trình M Y P cho phụ huynh."
+  },
+  {
+   "loai": "tin",
+   "so": 8,
+   "tieu_de": "Mỹ – Trung gia hạn đình chiến thương mại tới 10/7/2027",
+   "y_chinh": [
+    "Bắc Kinh xác nhận thêm 6 tháng",
+    "Cảnh báo đáp trả nếu Mỹ ban hành luật xuất khẩu chip",
+    "Hạn chót để Mỹ quyết luật chip: 1/1/2027"
+   ],
+   "nhan": "WORLD",
+   "uu_tien": false,
+   "nguon": "Storm Media, 23:00 ngày 24/12 (giờ Đài Bắc)",
+   "loi": "Tin thứ tám. Bộ Thương mại Trung Quốc xác nhận đình chiến thương mại với Mỹ được kéo dài thêm sáu tháng, tới ngày mười tháng bảy năm hai nghìn không trăm hai mươi bảy. Bộ Ngoại giao Trung Quốc đồng thời cảnh báo sẽ đáp trả nếu Mỹ ban hành dự luật kiểm soát xuất khẩu chip, mà Tổng thống Mỹ có hạn quyết định tới ngày một tháng một. Với anh, chuỗi cung ứng ổn định thêm nửa năm giúp kinh tế Việt Nam và nhu cầu trường quốc tế ít bị xáo trộn, nhưng giá thiết bị công nghệ cho phòng robot vẫn có thể biến động."
+  },
+  {
+   "loai": "tin",
+   "so": 9,
+   "tieu_de": "Thị trường: cược Fed tăng lãi suất, lợi suất Mỹ 10 năm ~5%",
+   "y_chinh": [
+    "Lợi suất trái phiếu Mỹ 10 năm khoảng 5,03%",
+    "Đồng USD hướng tới năm tăng khoảng 8%",
+    "Chứng khoán Mỹ, châu Á phần lớn tăng nhờ đình chiến"
+   ],
+   "nhan": "ECO",
+   "uu_tien": false,
+   "nguon": "SquawkNews, ngày 24/12 (một nguồn)",
+   "loi": "Tin thứ chín, theo một nguồn tin thị trường duy nhất. Số liệu lạm phát Mỹ khiến giới đầu tư đặt cược nhiều hơn vào khả năng Cục Dự trữ Liên bang Mỹ tăng lãi suất, lợi suất trái phiếu Mỹ kỳ hạn mười năm quanh năm phẩy không ba phần trăm, đồng đô la Mỹ hướng tới mức tăng khoảng tám phần trăm trong năm. Với anh, đô la mạnh làm tăng chi phí học phí du học, phí I B và chuyến học tập nước ngoài tính theo ngoại tệ, cần tính vào ngân sách năm hai nghìn không trăm hai mươi bảy."
+  },
+  {
+   "loai": "tin",
+   "so": 10,
+   "tieu_de": "Giá dầu giảm khi Mỹ chưa hành động với Iran",
+   "y_chinh": [
+    "Dầu WTI xuống dưới 81 USD/thùng",
+    "Mỹ loại trừ hành động ngay với Iran",
+    "Iran đặt điều kiện cho đàm phán"
+   ],
+   "nhan": "WORLD",
+   "uu_tien": false,
+   "nguon": "SquawkNews, ngày 24/12 (một nguồn)",
+   "loi": "Tin thứ mười, cũng theo một nguồn tin thị trường duy nhất. Giá dầu W T I giảm khoảng một phần trăm, xuống dưới tám mươi mốt đô la Mỹ một thùng, sau khi Tổng thống Mỹ loại trừ hành động ngay lập tức với Iran. Phía Iran cho biết vận tải biển chỉ bình thường khi Mỹ đáp ứng điều kiện để đàm phán. Với anh, căng thẳng vùng Vịnh dịu bớt là tín hiệu tốt cho chi phí đi lại của các chuyến học tập năm hai nghìn không trăm hai mươi bảy, nhưng chưa nên chốt giá vé quá sớm."
+  },
+  {
+   "loai": "hanh-dong",
+   "so": null,
+   "tieu_de": "3 việc nên làm hôm nay",
+   "y_chinh": [
+    "THỰC HIỆN: đối chiếu khung năng lực số (Thông tư 18/2026) với kế hoạch bồi dưỡng giáo viên MYP",
+    "GIAO VIỆC: nhờ bộ phận tư vấn tóm tắt Thông tư 95/2026 cho phụ huynh DP",
+    "BỎ QUA: các bài quảng cáo luyện thi IELTS, TOEIC"
+   ],
+   "nhan": "",
+   "uu_tien": false,
+   "nguon": "",
+   "loi": "Ba việc nên làm hôm nay. Thứ nhất, thực hiện: đối chiếu khung năng lực số trong Thông tư mười tám năm hai nghìn không trăm hai mươi sáu với kế hoạch bồi dưỡng giáo viên M Y P học kỳ hai. Thứ hai, giao việc: nhờ bộ phận tư vấn tuyển sinh tóm tắt Thông tư chín mươi lăm về xét tuyển đại học cho phụ huynh khối D P. Thứ ba, bỏ qua: các bài quảng cáo luyện thi I E L T S và TOEIC, vì không thay đổi kế hoạch của anh."
+  },
+  {
+   "loai": "ket",
+   "so": null,
+   "tieu_de": "Chúc anh Hieu Giáng sinh an lành",
+   "y_chinh": [
+    "Hẹn gặp lại sáng mai lúc 6:30"
+   ],
+   "nhan": "",
+   "uu_tien": false,
+   "nguon": "",
+   "loi": "Bản tin sáng nay đến đây là hết. Chúc anh Hieu một ngày Giáng sinh an lành và làm việc hiệu quả. Hẹn gặp lại anh sáng mai."
+  }
+ ]
+}
