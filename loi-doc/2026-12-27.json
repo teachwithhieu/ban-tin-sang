@@ -1,0 +1,185 @@
+{
+ "ngay": "2026-12-27",
+ "slides": [
+  {
+   "loai": "mo-dau",
+   "so": null,
+   "tieu_de": "Chào buổi sáng – Chủ nhật 27/12/2026",
+   "y_chinh": [
+    "10 tin giáo dục, AI và thế giới",
+    "Tác động tới công việc 6–12 tháng tới",
+    "3 việc nên làm"
+   ],
+   "nhan": "",
+   "uu_tien": false,
+   "nguon": "",
+   "loi": "Chào buổi sáng anh Hieu. Hôm nay là Chủ nhật, ngày hai mươi bảy tháng mười hai năm hai nghìn không trăm hai mươi sáu. Cuối tuần ít tin mới, nên bản tin hôm nay gồm các tin của hôm qua và vài tin quan trọng từ hai ba ngày trước. Mình cùng điểm mười tin đáng chú ý nhất cho công việc của anh nhé."
+  },
+  {
+   "loai": "tin",
+   "so": 1,
+   "tieu_de": "TP.HCM chọn Tiếng Anh là môn thứ ba thi lớp 10 năm 2027",
+   "y_chinh": [
+    "Thi Văn, Ngoại ngữ ngày 1/6; Toán, môn chuyên ngày 2/6/2027",
+    "Khoảng 186.000 thí sinh, tăng ~35.000",
+    "Từ 2028 chỉ còn 2 môn (Thông tư 113)"
+   ],
+   "nhan": "MOET",
+   "uu_tien": true,
+   "nguon": "VnExpress, 10:49 26/12",
+   "loi": "Tin thứ nhất. Thành phố Hồ Chí Minh chọn Tiếng Anh là môn thi thứ ba vào lớp mười công lập năm hai nghìn không trăm hai mươi bảy, cùng Toán và Ngữ văn. Ngữ văn và Ngoại ngữ thi ngày một tháng sáu, Toán và môn chuyên thi ngày hai tháng sáu. Dự kiến khoảng một trăm tám mươi sáu nghìn thí sinh, tăng khoảng ba mươi lăm nghìn em, nên cạnh tranh sẽ rất căng. Với anh, đây là cơ hội tư vấn tuyển sinh: phụ huynh lớp chín sẽ cân nhắc trường tư và trường quốc tế nhiều hơn trong sáu tháng tới."
+  },
+  {
+   "loai": "tin",
+   "so": 2,
+   "tieu_de": "Bộ GD&ĐT công bố 10 kết quả nổi bật năm 2026",
+   "y_chinh": [
+    "Số hóa 99% dữ liệu người học, 85 triệu văn bằng",
+    "Đưa nội dung AI vào chương trình phổ thông",
+    "33 cơ sở đại học trong QS châu Á"
+   ],
+   "nhan": "MOET",
+   "uu_tien": true,
+   "nguon": "VTV, 06:35 26/12",
+   "loi": "Tin thứ hai. Bộ Giáo dục và Đào tạo công bố mười kết quả nổi bật năm hai nghìn không trăm hai mươi sáu. Đáng chú ý là số hóa chín mươi chín phần trăm dữ liệu người học và tám mươi lăm triệu văn bằng, chứng chỉ, cùng việc đưa nội dung trí tuệ nhân tạo vào chương trình phổ thông. Với vai trò điều phối MYP, anh nên chuẩn bị bảng đối chiếu giữa nội dung AI của Bộ và môn Thiết kế MYP, vì phụ huynh và Sở sẽ hỏi về điều này trong năm tới."
+  },
+  {
+   "loai": "tin",
+   "so": 3,
+   "tieu_de": "Thi khoa học kỹ thuật: dùng AI phải khai báo, nhật ký nghiên cứu bắt buộc",
+   "y_chinh": [
+    "Thông tư 84: giảm lĩnh vực thi từ 22 xuống 16",
+    "Bắt buộc nhật ký và dữ liệu gốc, người hướng dẫn ký hàng tháng",
+    "Bịa dữ liệu hoặc để AI làm thay: cấm thi 1–2 năm"
+   ],
+   "nhan": "AI",
+   "uu_tien": true,
+   "nguon": "VnExpress, 16:22 25/12",
+   "loi": "Tin thứ ba, từ chiều hai mươi lăm tháng mười hai. Bộ Giáo dục và Đào tạo siết cuộc thi khoa học kỹ thuật cho học sinh trung học. Học sinh được dùng trí tuệ nhân tạo nếu khai báo, nhưng bịa dữ liệu hoặc để AI làm phần nghiên cứu cốt lõi sẽ bị cấm thi một đến hai năm. Nhật ký nghiên cứu và dữ liệu gốc là bắt buộc. Yêu cầu này rất giống tinh thần Personal Project và tiêu chí liêm chính học thuật của IB, nên anh có thể dùng làm cầu nối giữa chương trình Bộ và IB."
+  },
+  {
+   "loai": "tin",
+   "so": 4,
+   "tieu_de": "ĐHQG Hà Nội công bố lịch thi đánh giá năng lực HSA 2027",
+   "y_chinh": [
+    "5 đợt thi từ 13/3 đến 9/5/2027",
+    "Lệ phí 520.000 đồng, giảm 80.000",
+    "Năm 2026: gần 117.000 thí sinh, hơn 110 trường dùng"
+   ],
+   "nhan": "MOET",
+   "uu_tien": false,
+   "nguon": "VnExpress, 12:23 26/12",
+   "loi": "Tin thứ tư. Đại học Quốc gia Hà Nội công bố lịch thi đánh giá năng lực năm hai nghìn không trăm hai mươi bảy, gồm năm đợt từ mười ba tháng ba đến chín tháng năm. Lệ phí năm trăm hai mươi nghìn đồng, giảm tám mươi nghìn. Học sinh DP lớp mười hai muốn xét đại học trong nước nên được nhắc đăng ký sớm, và bộ phận tư vấn đại học của trường có thể đưa lịch này vào kế hoạch học kỳ hai."
+  },
+  {
+   "loai": "tin",
+   "so": 5,
+   "tieu_de": "Hơn 11.000 giáo viên Tiếng Anh chưa đạt chuẩn",
+   "y_chinh": [
+    "18% giáo viên Tiếng Anh chưa đạt B2",
+    "Cần thêm 22.000 giáo viên đến 2030",
+    "23/34 tỉnh có kế hoạch Tiếng Anh là ngôn ngữ thứ hai"
+   ],
+   "nhan": "MOET",
+   "uu_tien": false,
+   "nguon": "VnExpress, 09:56 24/12",
+   "loi": "Tin thứ năm. Theo báo cáo tổng kết của Bộ, khoảng mười một nghìn giáo viên Tiếng Anh, tức hơn mười tám phần trăm, chưa đạt chuẩn bê hai. Cả nước cần thêm hai mươi hai nghìn giáo viên đến năm hai nghìn không trăm ba mươi, và hai mươi ba trên ba mươi tư tỉnh thành đã có kế hoạch đưa Tiếng Anh thành ngôn ngữ thứ hai. Thị trường giáo viên dạy bằng tiếng Anh sẽ còn khan hiếm, nên anh nên giữ chân giáo viên giỏi và có kế hoạch tuyển dụng sớm cho năm học tới."
+  },
+  {
+   "loai": "tin",
+   "so": 6,
+   "tieu_de": "Năm 2027: sắp xếp đại học, đầu tư công hơn 57.000 tỷ đồng",
+   "y_chinh": [
+    "Giảm ít nhất 20% đầu mối đại học trước 1/4/2027",
+    "AI đã thí điểm ở 34 tỉnh, 1,29 triệu lượt học sinh",
+    "Chuẩn bị miễn phí sách giáo khoa từ 2028–2029"
+   ],
+   "nhan": "MOET",
+   "uu_tien": false,
+   "nguon": "Đại biểu Nhân dân, 08:24 24/12",
+   "loi": "Tin thứ sáu. Ngành giáo dục bước vào năm hai nghìn không trăm hai mươi bảy với khẩu hiệu đổi mới tư duy, chuyển biến mạnh mẽ, kết quả thực chất. Kế hoạch đầu tư công giai đoạn hai nghìn không trăm hai mươi sáu đến hai nghìn không trăm ba mươi vượt năm mươi bảy nghìn tỷ đồng, gấp khoảng mười lần giai đoạn trước. Giáo dục AI đã thí điểm ở ba mươi tư tỉnh với một phẩy hai chín triệu lượt học sinh. Trường công sẽ mạnh lên về cơ sở vật chất, nên trường tư cần nói rõ giá trị khác biệt như IB và học tập liên môn."
+  },
+  {
+   "loai": "tin",
+   "so": 7,
+   "tieu_de": "TP.HCM: 62 xã phường còn thiếu phòng học",
+   "y_chinh": [
+    "Đạt 280 phòng/10.000 dân, mục tiêu 300 vào 2030",
+    "Kêu gọi hợp tác công tư, chủ đầu tư phải xây trường",
+    "Thiếu nhiều nhất: Tăng Nhơn Phú, Tân Thới Hiệp"
+   ],
+   "nhan": "ECO",
+   "uu_tien": false,
+   "nguon": "Sài Gòn Giải Phóng, 14:38 23/12",
+   "loi": "Tin thứ bảy. Thành phố Hồ Chí Minh đạt hai trăm tám mươi phòng học trên mười nghìn dân trong độ tuổi đi học, nhưng sáu mươi hai xã phường vẫn dưới chuẩn, nhiều lớp quá sĩ số và chưa học hai buổi. Thành phố kêu gọi hợp tác công tư và yêu cầu chủ đầu tư khu đô thị xây trường cùng nhà ở. Đây là tín hiệu tốt cho khối trường tư và trường song ngữ, nhất là ở khu công nghiệp và đô thị mới."
+  },
+  {
+   "loai": "tin",
+   "so": 8,
+   "tieu_de": "ChatGPT và Codex có thêm tính năng tạo âm thanh",
+   "y_chinh": [
+    "Tạo hiệu ứng, nhạc nền, giọng đọc từ văn bản",
+    "Cho các gói trả phí trên web và máy tính",
+    "Chưa có qua API (chỉ một nguồn tổng hợp)"
+   ],
+   "nhan": "AI",
+   "uu_tien": false,
+   "nguon": "DEV Community (AI Daily Digest), 25/12",
+   "loi": "Tin thứ tám. Theo một bản tổng hợp tin AI, OpenAI đã thêm tính năng tạo âm thanh vào ChatGPT và Codex, gồm hiệu ứng, nhạc nền và giọng đọc từ văn bản, cho các gói trả phí. Tin này mới thấy ở một nguồn. Nếu đúng, giáo viên và học sinh MYP Thiết kế sẽ làm sản phẩm đa phương tiện nhanh hơn, và anh nên cập nhật hướng dẫn dùng AI về quyền tác giả âm thanh."
+  },
+  {
+   "loai": "tin",
+   "so": 9,
+   "tieu_de": "Anthropic thử nghiệm giới hạn tốc độ tự cải tiến của AI",
+   "y_chinh": [
+    "Chờ 14 ngày với mô hình mới trước khi mở rộng nghiên cứu",
+    "Tỷ lệ dùng cho nghiên cứu bị giới hạn chỉ còn 0,3%",
+    "Chỉ thấy ở một nguồn tổng hợp"
+   ],
+   "nhan": "AI",
+   "uu_tien": false,
+   "nguon": "DEV Community (AI Daily Digest), 25/12",
+   "loi": "Tin thứ chín, cũng chỉ thấy ở một bản tổng hợp. Anthropic công bố kết quả thử nghiệm một khoảng chờ mười bốn ngày với mô hình mới, nhằm hạn chế việc AI tự cải tiến quá nhanh. Đây là chủ đề hay cho bài học về đạo đức công nghệ trong MYP Thiết kế và môn Lý thuyết nhận thức, giúp học sinh thấy các công ty AI cũng tự đặt giới hạn."
+  },
+  {
+   "loai": "tin",
+   "so": 10,
+   "tieu_de": "Mỹ siết xuất khẩu chip, Trung Quốc cảnh báo đáp trả",
+   "y_chinh": [
+    "Ông Trump sẽ ký luật kiểm soát xuất khẩu chip",
+    "Bắt buộc theo dõi vị trí chip để chống buôn lậu",
+    "Mỹ–Trung giữ nguyên thuế quan đến 10/7/2027"
+   ],
+   "nhan": "WORLD",
+   "uu_tien": false,
+   "nguon": "Tuổi Trẻ, 06:28 25/12",
+   "loi": "Tin thứ mười, từ sáng hai mươi lăm tháng mười hai. Tổng thống Trump cho biết sẽ ký luật hiện đại hóa kiểm soát xuất khẩu chip, buộc doanh nghiệp theo dõi vị trí chip tiên tiến. Trung Quốc cảnh báo sẽ đáp trả kiên quyết. Trước đó hai nước đã gia hạn đình chiến thương mại, giữ nguyên thuế quan đến mười tháng bảy năm hai nghìn không trăm hai mươi bảy. Việt Nam có thể hưởng lợi từ dịch chuyển chuỗi bán dẫn, làm tăng nhu cầu học sinh giỏi STEM và robotics, một lợi thế cho chương trình VEX IQ của anh."
+  },
+  {
+   "loai": "hanh-dong",
+   "so": null,
+   "tieu_de": "3 việc nên làm",
+   "y_chinh": [
+    "EXECUTE: thêm quy định khai báo AI và nhật ký nghiên cứu vào hướng dẫn Personal Project",
+    "DELEGATE: tuyển sinh chuẩn bị bản tin cho phụ huynh lớp 9 về thi lớp 10 năm 2027",
+    "DELETE: bỏ theo dõi tin đồn mô hình AI mới, chỉ giữ tin có tác động lớp học"
+   ],
+   "nhan": "",
+   "uu_tien": false,
+   "nguon": "",
+   "loi": "Ba việc nên làm. Một, tự làm: thêm quy định khai báo AI và nhật ký nghiên cứu vào hướng dẫn Personal Project, theo tinh thần cuộc thi khoa học kỹ thuật mới. Hai, giao việc: nhờ bộ phận tuyển sinh soạn bản tin cho phụ huynh lớp chín về kỳ thi lớp mười năm hai nghìn không trăm hai mươi bảy. Ba, bỏ: không cần theo dõi tin đồn về các mô hình AI mới, chỉ giữ những tin tác động trực tiếp tới lớp học."
+  },
+  {
+   "loai": "ket",
+   "so": null,
+   "tieu_de": "Chúc anh Chủ nhật vui vẻ",
+   "y_chinh": [
+    "Hẹn gặp lại sáng mai"
+   ],
+   "nhan": "",
+   "uu_tien": false,
+   "nguon": "",
+   "loi": "Bản tin sáng nay đến đây là hết. Chúc anh Hieu một ngày Chủ nhật thư thái và nạp lại năng lượng. Hẹn gặp anh sáng mai."
+  }
+ ]
+}
