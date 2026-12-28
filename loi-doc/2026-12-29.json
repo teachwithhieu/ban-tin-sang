@@ -1,0 +1,186 @@
+{
+ "ngay": "2026-12-29",
+ "slides": [
+  {
+   "loai": "mo-dau",
+   "so": null,
+   "tieu_de": "Chào buổi sáng – 29/12/2026",
+   "y_chinh": [
+    "10 tin trong 24 giờ qua",
+    "Tâm điểm: số hóa văn bằng trên VNeID, đề thi lớp 10 TP.HCM, AI trong đánh giá",
+    "Không có tin IB mới trong 24 giờ qua"
+   ],
+   "nhan": "",
+   "uu_tien": false,
+   "nguon": "",
+   "loi": "Chào buổi sáng anh Hieu. Hôm nay là thứ Ba, ngày hai mươi chín tháng mười hai năm hai nghìn không trăm hai mươi sáu. Bản tin sáng nay có mười tin trong hai mươi bốn giờ qua. Tâm điểm là chiến dịch số hóa văn bằng trên VNeID, cấu trúc đề thi lớp mười của Thành phố Hồ Chí Minh, và làn sóng trí tuệ nhân tạo trong đánh giá học sinh. Trong hai mươi bốn giờ qua không có tin mới nào từ IB."
+  },
+  {
+   "loai": "tin",
+   "so": 1,
+   "tieu_de": "Công điện 82: số hóa 100% văn bằng lên VNeID",
+   "y_chinh": [
+    "Số hóa văn bằng cấp từ 1970 trước 15/01/2027",
+    "Bộ GD&ĐT hướng dẫn, kết nối API với VNeID",
+    "Cao điểm xác thực 15/01–15/02/2027"
+   ],
+   "nhan": "MOET",
+   "uu_tien": true,
+   "nguon": "Báo Chính phủ, 28/12 17:53",
+   "loi": "Tin thứ nhất, ưu tiên cao. Chiều qua, Phó Thủ tướng Lê Tiến Châu ký công điện số tám mươi hai về đợt cao điểm xác thực văn bằng, chứng chỉ trên VNeID. Các cơ sở đào tạo phải số hóa toàn bộ văn bằng cấp từ năm một nghìn chín trăm bảy mươi, ký số và kết nối với VNeID trước ngày mười lăm tháng một năm hai nghìn không trăm hai mươi bảy. Cao điểm hướng dẫn người dân chạy từ mười lăm tháng một đến mười lăm tháng hai. Với anh: hồ sơ giáo viên và tuyển dụng sẽ chuyển dần sang xác thực số. Trường nên rà dữ liệu văn bằng của giáo viên và học sinh ngay trong quý một."
+  },
+  {
+   "loai": "tin",
+   "so": 2,
+   "tieu_de": "TP.HCM công bố cấu trúc đề thi lớp 10 năm 2027",
+   "y_chinh": [
+    "Toán 120 phút, 7 câu; Văn 120 phút; Anh 90 phút, 40 câu",
+    "Thi ngày 1–2/6/2027",
+    "Khoảng 186.000 thí sinh, tăng 35.000"
+   ],
+   "nhan": "MOET",
+   "uu_tien": true,
+   "nguon": "VnExpress, 28/12 11:13",
+   "loi": "Tin thứ hai, ưu tiên cao. Sáng qua, Thành phố Hồ Chí Minh công bố cấu trúc đề thi lớp mười năm hai nghìn không trăm hai mươi bảy. Môn Toán một trăm hai mươi phút gồm bảy câu, nhiều câu gắn với tình huống thực tế. Ngữ văn một trăm hai mươi phút, tiếng Anh chín mươi phút với bốn mươi câu. Kỳ thi diễn ra ngày một và hai tháng sáu, dự kiến khoảng một trăm tám mươi sáu nghìn thí sinh, tăng ba mươi lăm nghìn. Với anh: phụ huynh học sinh lớp chín song bằng sẽ hỏi về lộ trình. Đây là dịp để trường nói rõ cách MYP vẫn chuẩn bị tốt kỹ năng vận dụng thực tế."
+  },
+  {
+   "loai": "tin",
+   "so": 3,
+   "tieu_de": "Thông tư 89: đề chung cuối kỳ và học bạ số",
+   "y_chinh": [
+    "Sở ra đề chung cuối học kỳ lớp 5, 9, 12",
+    "Kiểm tra trên máy tính có giá trị như giấy",
+    "Học bạ số có ký số, lưu vết điện tử"
+   ],
+   "nhan": "MOET",
+   "uu_tien": true,
+   "nguon": "Giáo dục và Thời đại, 27/12, cập nhật 28/12",
+   "loi": "Tin thứ ba. Báo Giáo dục và Thời đại phân tích Thông tư tám mươi chín năm hai nghìn không trăm hai mươi sáu về kiểm tra đánh giá, bài được cập nhật tối qua. Sở sẽ ra đề chung cuối học kỳ cho lớp năm, lớp chín và lớp mười hai. Bài kiểm tra trên máy tính có giá trị như bài giấy, và học bạ số trở thành hồ sơ chính thức có ký số. Với anh: đây là điểm giao giữa Toddle và hệ thống của Bộ. Nên lên phương án xuất dữ liệu điểm và quy trình ký số trước học kỳ hai."
+  },
+  {
+   "loai": "tin",
+   "so": 4,
+   "tieu_de": "Seoul đưa AI chấm tự luận vào mọi trường đến 2030",
+   "y_chinh": [
+    "Hệ thống Chaeum AI: 20% trường năm 2027, 100% năm 2030",
+    "Kiểm tra năng lực số, AI cho 100.000 học sinh/năm từ 2028",
+    "Một nguồn: SBS News"
+   ],
+   "nhan": "AI",
+   "uu_tien": false,
+   "nguon": "SBS News, 28/12 15:00 KST",
+   "loi": "Tin thứ tư. Theo SBS News, Sở Giáo dục Seoul sẽ đưa hệ thống trí tuệ nhân tạo Chaeum hỗ trợ chấm bài tự luận vào hai mươi phần trăm số trường năm hai nghìn không trăm hai mươi bảy và toàn bộ trường vào năm hai nghìn không trăm ba mươi. Từ năm hai nghìn không trăm hai mươi tám, họ kiểm tra năng lực số và trí tuệ nhân tạo cho một trăm nghìn học sinh mỗi năm. Tin này mới thấy ở một nguồn. Với anh: AI hỗ trợ chấm theo tiêu chí là hướng đi phù hợp với rubric MYP, đáng thử ở quy mô nhỏ."
+  },
+  {
+   "loai": "tin",
+   "so": 5,
+   "tieu_de": "Phụ huynh Mỹ kiện đòi gỡ Gemini khỏi sản phẩm giáo dục",
+   "y_chinh": [
+    "Phụ huynh 8 bang khởi kiện tập thể",
+    "Los Angeles tắt AI Overviews trên máy trường",
+    "64% người Mỹ cho rằng AI phát triển quá nhanh"
+   ],
+   "nhan": "AI",
+   "uu_tien": true,
+   "nguon": "AP qua Inquirer, 28/12",
+   "loi": "Tin thứ năm, ưu tiên cao. Hãng AP tổng kết năm hai nghìn không trăm hai mươi sáu là năm công chúng phản ứng mạnh với các công ty công nghệ lớn. Phụ huynh tám bang của Mỹ kiện tập thể, đòi gỡ Gemini khỏi sản phẩm giáo dục của Google. Học khu Los Angeles đã tắt tính năng tóm tắt bằng AI trên thiết bị của trường. Với anh: phụ huynh trường quốc tế ở Việt Nam sẽ hỏi trường dùng AI thế nào. Một chính sách AI rõ ràng cho học sinh sẽ là điểm cộng khi anh hướng tới vai trò lãnh đạo học thuật."
+  },
+  {
+   "loai": "tin",
+   "so": 6,
+   "tieu_de": "10 dự báo EdTech năm 2027",
+   "y_chinh": [
+    "Đánh giá vấn đáp, bảo vệ sản phẩm thay bài nộp",
+    "Siết dữ liệu học sinh với nhà cung cấp AI",
+    "Chỉ gia hạn công cụ thật sự tiết kiệm thời gian"
+   ],
+   "nhan": "AI",
+   "uu_tien": false,
+   "nguon": "EdTech Innovation Hub, 28/12",
+   "loi": "Tin thứ sáu. EdTech Innovation Hub đưa ra mười dự báo cho năm hai nghìn không trăm hai mươi bảy. Nổi bật là trường học sẽ chuyển sang đánh giá vấn đáp và bảo vệ sản phẩm vì AI làm bài nộp khó kiểm chứng. Trường cũng sẽ đòi nhà cung cấp AI minh bạch về dữ liệu học sinh, và chỉ gia hạn công cụ giáo viên thực sự dùng. Với anh: tiêu chí D của MYP Design và phần đánh giá quá trình rất hợp với xu hướng này."
+  },
+  {
+   "loai": "tin",
+   "so": 7,
+   "tieu_de": "Google chặn Gemini phá mã hóa phổ biến",
+   "y_chinh": [
+    "DeepMind áp dụng rào chắn mới từ Chủ nhật",
+    "Anthropic chặn từ 8/12, OpenAI từ 17/12",
+    "Vẫn hỗ trợ an ninh mạng phòng thủ"
+   ],
+   "nhan": "AI",
+   "uu_tien": false,
+   "nguon": "Yahoo Finance, 28/12",
+   "loi": "Tin thứ bảy. Google DeepMind cho biết đã bắt đầu chặn việc dùng Gemini để phá các chuẩn mã hóa phổ biến, sau khi trao đổi với chính phủ Mỹ. Anthropic và OpenAI đã làm tương tự từ đầu tháng mười hai. Các hãng cho biết mô hình chưa phát hành đã tìm ra điểm yếu trong mã hóa hiện có. Với anh: đây là chất liệu thời sự tốt cho bài ICT về an toàn số và mã hóa, và là lý do nên rà lại mật khẩu, xác thực hai lớp của hệ thống trường."
+  },
+  {
+   "loai": "tin",
+   "so": 8,
+   "tieu_de": "Singapore: 3 đại học Việt được cộng điểm visa lao động",
+   "y_chinh": [
+    "ĐH Duy Tân (nhóm A), ĐHQG Hà Nội, ĐHQG TP.HCM (nhóm B)",
+    "Áp dụng từ 1/1/2027",
+    "Nhóm B chỉ cộng điểm một số ngành như CNTT"
+   ],
+   "nhan": "ECO",
+   "uu_tien": false,
+   "nguon": "VnExpress, 28/12 14:18",
+   "loi": "Tin thứ tám. Từ ngày một tháng một năm hai nghìn không trăm hai mươi bảy, bằng của ba đại học Việt Nam được cộng điểm khi xin thị thực lao động Employment Pass của Singapore. Đó là Đại học Duy Tân, Đại học Quốc gia Hà Nội và Đại học Quốc gia Thành phố Hồ Chí Minh, trong đó nhóm B chỉ áp dụng cho một số ngành như công nghệ thông tin. Với anh: đây là thông tin hữu ích cho tư vấn hướng nghiệp lớp chín và lớp mười, khi học sinh cân nhắc học trong nước hay ra nước ngoài."
+  },
+  {
+   "loai": "tin",
+   "so": 9,
+   "tieu_de": "Điện: mới đạt 5% công suất nguồn theo Quy hoạch điện VIII",
+   "y_chinh": [
+    "Lưới điện mới hoàn thành khoảng 28,6%",
+    "18 dự án điện khí LNG chậm tiến độ",
+    "Nguy cơ thiếu điện miền Bắc trước 2030"
+   ],
+   "nhan": "ECO",
+   "uu_tien": false,
+   "nguon": "Báo Chính phủ, 28/12 17:53",
+   "loi": "Tin thứ chín. Theo thông báo của Văn phòng Chính phủ hôm qua, sau ba năm mới có khoảng năm phần trăm công suất nguồn điện theo Quy hoạch điện tám điều chỉnh được đưa vào vận hành. Lưới điện mới hoàn thành khoảng hai mươi tám phẩy sáu phần trăm, và mười tám dự án điện khí chậm tiến độ. Chính phủ cũng giao xây dựng chính sách hỗ trợ hộ gia đình lắp điện mặt trời mái nhà trong tháng một. Với anh: chủ đề năng lượng là bối cảnh thực tế tốt cho dự án STEAM và robotics về năng lượng tái tạo."
+  },
+  {
+   "loai": "tin",
+   "so": 10,
+   "tieu_de": "Eo biển Hormuz: thêm ba tàu chở dầu trúng thủy lôi",
+   "y_chinh": [
+    "Căng thẳng Mỹ – Iran tiếp tục leo thang",
+    "Mỹ phong tỏa dầu với Cuba, Caribe kêu gọi đối thoại",
+    "Rủi ro giá dầu, chi phí vận chuyển đầu năm"
+   ],
+   "nhan": "WORLD",
+   "uu_tien": false,
+   "nguon": "Anadolu, 28/12",
+   "loi": "Tin thứ mười. Theo hãng Anadolu, quân đội Iran cho biết thêm ba tàu chở dầu trúng thủy lôi ở phía đông eo biển Hormuz và bốc cháy, trong khi căng thẳng Mỹ và Iran tiếp tục leo thang. Ở châu Mỹ, Mỹ đang phong tỏa dầu với Cuba và các nước Caribe kêu gọi đối thoại. Với anh: giá dầu và chi phí đi lại có thể tăng đầu năm, cần tính đến khi chốt ngân sách chuyến đi học tập Nhật Bản năm hai nghìn không trăm hai mươi bảy."
+  },
+  {
+   "loai": "hanh-dong",
+   "so": null,
+   "tieu_de": "3 việc nên làm",
+   "y_chinh": [
+    "EXECUTE: rà dữ liệu văn bằng, học bạ để kết nối VNeID và Thông tư 89",
+    "DELEGATE: bộ phận IT kiểm tra cài đặt AI và dữ liệu học sinh trên Google, Toddle",
+    "EXECUTE: thêm một nhiệm vụ đánh giá vấn đáp trong MYP Design học kỳ 2"
+   ],
+   "nhan": "",
+   "uu_tien": false,
+   "nguon": "",
+   "loi": "Ba việc nên làm. Một, thực hiện: rà dữ liệu văn bằng và học bạ của trường để sẵn sàng cho VNeID và Thông tư tám mươi chín. Hai, giao việc: nhờ bộ phận công nghệ thông tin kiểm tra cài đặt trí tuệ nhân tạo và chính sách dữ liệu học sinh trên Google và Toddle. Ba, thực hiện: thêm một nhiệm vụ đánh giá vấn đáp, bảo vệ sản phẩm trong môn MYP Design học kỳ hai."
+  },
+  {
+   "loai": "ket",
+   "so": null,
+   "tieu_de": "Chúc anh một ngày hiệu quả",
+   "y_chinh": [
+    "Bản tin tiếp theo: 6:00 sáng mai",
+    "Nguồn: Báo Chính phủ, VnExpress, GD&TĐ, SBS, AP, Yahoo Finance, Anadolu"
+   ],
+   "nhan": "",
+   "uu_tien": false,
+   "nguon": "",
+   "loi": "Đó là bản tin sáng nay. Chúc anh Hieu một ngày làm việc hiệu quả, hẹn gặp lại anh sáng mai."
+  }
+ ]
+}
