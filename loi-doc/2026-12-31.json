@@ -1,0 +1,186 @@
+{
+ "ngay": "2026-12-31",
+ "slides": [
+  {
+   "loai": "mo-dau",
+   "so": null,
+   "tieu_de": "Bản tin sáng 31/12/2026",
+   "y_chinh": [
+    "10 tin trong 24 giờ qua",
+    "Giáo dục, AI, kinh tế, thế giới",
+    "Ngày cuối cùng của năm 2026"
+   ],
+   "nhan": "",
+   "uu_tien": false,
+   "nguon": "",
+   "loi": "Chào buổi sáng anh Hieu. Hôm nay là thứ năm, ngày ba mươi mốt tháng mười hai năm hai nghìn không trăm hai mươi sáu, ngày cuối cùng của năm. Bản tin sáng nay có mười tin chọn lọc trong hai mươi bốn giờ qua, về giáo dục, trí tuệ nhân tạo, kinh tế và thế giới, kèm đánh giá ảnh hưởng tới công việc của anh trong sáu đến mười hai tháng tới. Hôm qua không có tin mới nào từ tổ chức IB."
+  },
+  {
+   "loai": "tin",
+   "so": 1,
+   "tieu_de": "Ngoại thương nâng sàn SAT, tăng quy đổi IELTS",
+   "y_chinh": [
+    "Sàn SAT 1.380 → 1.400",
+    "IELTS 6.5 = 8,75 điểm (tăng 0,25)",
+    "Bỏ xét TSA, V-ACT, ACT; không nhắc IB"
+   ],
+   "nhan": "MOET",
+   "uu_tien": true,
+   "nguon": "VnExpress, 23:14 30/12",
+   "loi": "Tin thứ nhất. Tối qua, Đại học Ngoại thương công bố phương thức tuyển sinh năm hai nghìn không trăm hai mươi bảy. Điểm sàn SAT tăng từ một nghìn ba trăm tám mươi lên một nghìn bốn trăm. IELTS sáu phẩy năm nay quy đổi thành tám phẩy bảy lăm điểm môn tiếng Anh, tăng không phẩy hai lăm so với năm trước. Trường bỏ xét các bài thi TSA, V-ACT và ACT, và bài báo không nhắc đến bằng IB. Với anh, đây là dữ liệu cần đưa vào tư vấn lộ trình đại học trong nước cho học sinh lớp mười đến lớp mười hai, nhất là những em học Chương trình Tú tài IB."
+  },
+  {
+   "loai": "tin",
+   "so": 2,
+   "tieu_de": "Lệ phí IELTS tăng từ 1/1/2027",
+   "y_chinh": [
+    "4.664.000đ → 4.750.000đ (+1,8%)",
+    "Do hết giảm 2% VAT sau 31/12",
+    "Đăng ký trước 1/1 giữ giá cũ"
+   ],
+   "nhan": "ECO",
+   "uu_tien": false,
+   "nguon": "VnExpress, 20:01 30/12",
+   "loi": "Tin thứ hai. Từ ngày một tháng một năm hai nghìn không trăm hai mươi bảy, lệ phí thi IELTS tại Việt Nam tăng lên bốn triệu bảy trăm năm mươi nghìn đồng, tăng tám mươi sáu nghìn đồng, khoảng một phẩy tám phần trăm. Nguyên nhân là chính sách giảm hai phần trăm thuế giá trị gia tăng hết hiệu lực sau ngày ba mươi mốt tháng mười hai. Mức tăng nhỏ, nhưng là dấu hiệu chi phí dịch vụ giáo dục và các hợp đồng nhà cung cấp năm tới sẽ chịu thuế mười phần trăm trở lại."
+  },
+  {
+   "loai": "tin",
+   "so": 3,
+   "tieu_de": "6.579 học sinh thi học sinh giỏi quốc gia",
+   "y_chinh": [
+    "Thi 30–31/12, 14 môn",
+    "TP.HCM có 484 thí sinh",
+    "Lần đầu có môn tiếng Hàn"
+   ],
+   "nhan": "MOET",
+   "uu_tien": false,
+   "nguon": "Tuổi Trẻ, 08:49 30/12",
+   "loi": "Tin thứ ba. Sáng hôm qua, sáu nghìn năm trăm bảy mươi chín thí sinh trung học phổ thông cả nước bắt đầu kỳ thi chọn học sinh giỏi quốc gia, gồm mười bốn môn, thi trong hai ngày ba mươi và ba mươi mốt tháng mười hai. Thành phố Hồ Chí Minh có bốn trăm tám mươi tư thí sinh. Năm nay lần đầu có môn tiếng Hàn. Thông tin này hữu ích khi anh so sánh thành tích học thuật của trường mình với hệ thống công lập trong truyền thông tuyển sinh."
+  },
+  {
+   "loai": "tin",
+   "so": 4,
+   "tieu_de": "TP.HCM: áp lực chỗ học lớp 1, lớp 6",
+   "y_chinh": [
+    "Nhu cầu tăng cục bộ ở ~50 phường (lớp 1), 81 (lớp 6)",
+    "Khu Bình Dương cũ áp lực nhất",
+    "~5.877 HS dự kiến vào lớp 6 ngoài công lập"
+   ],
+   "nhan": "MOET",
+   "uu_tien": true,
+   "nguon": "Tuổi Trẻ, 15:30 29/12",
+   "loi": "Tin thứ tư, đăng chiều hai mươi chín tháng mười hai. Sở Giáo dục và Đào tạo Thành phố Hồ Chí Minh dự báo tổng số học sinh vào lớp một và lớp sáu năm học hai nghìn không trăm hai mươi bảy đến hai nghìn không trăm hai mươi tám không tăng, nhưng thiếu chỗ cục bộ ở khoảng năm mươi phường xã với lớp một và tám mươi mốt phường xã với lớp sáu. Khoảng năm nghìn tám trăm bảy mươi bảy học sinh lớp năm dự kiến vào lớp sáu ở trường ngoài công lập. Đây là tín hiệu tốt cho tuyển sinh lớp sáu, tức năm đầu Chương trình Trung học cơ sở IB tại trường anh."
+  },
+  {
+   "loai": "tin",
+   "so": 5,
+   "tieu_de": "TP.HCM: FDI gần 22 tỷ USD năm 2026",
+   "y_chinh": [
+    "201 dự án mới, 21,8 tỷ USD",
+    "GRDP ước tăng 10,12%",
+    "GRDP/người 9.670 USD; mục tiêu 2027 +10,4%"
+   ],
+   "nhan": "ECO",
+   "uu_tien": true,
+   "nguon": "VnExpress, 18:22 30/12",
+   "loi": "Tin thứ năm. Thành phố Hồ Chí Minh thu hút gần hai mươi hai tỷ đô la Mỹ vốn đầu tư nước ngoài năm hai nghìn không trăm hai mươi sáu, gấp đôi kế hoạch. Tổng sản phẩm trên địa bàn ước tăng mười phẩy mười hai phần trăm, bình quân đầu người đạt chín nghìn sáu trăm bảy mươi đô la. Dòng vốn và chuyên gia nước ngoài tăng sẽ kéo theo nhu cầu trường quốc tế và song ngữ, củng cố thị trường mà anh nhắm tới cho vị trí lãnh đạo học thuật."
+  },
+  {
+   "loai": "tin",
+   "so": 6,
+   "tieu_de": "Nhà đầu tư săn doanh nghiệp tăng năng suất nhờ AI",
+   "y_chinh": [
+    "2026: tiền đổ vào chip, trung tâm dữ liệu",
+    "2027: chuyển sang DN dùng AI giảm chi phí",
+    "Goldman: capex hyperscaler 1.200 tỷ USD"
+   ],
+   "nhan": "AI",
+   "uu_tien": false,
+   "nguon": "VnExpress theo Reuters, 00:02 31/12",
+   "loi": "Tin thứ sáu, theo Reuters. Sau một năm tiền đổ vào chip và trung tâm dữ liệu, năm hai nghìn không trăm hai mươi bảy giới đầu tư được dự báo chuyển sang các doanh nghiệp dùng trí tuệ nhân tạo để giảm chi phí và tăng năng suất, dù bằng chứng hiệu quả còn hạn chế. Với anh, câu hỏi tương tự sẽ đến từ ban giám hiệu: trí tuệ nhân tạo tiết kiệm được bao nhiêu giờ làm việc. Nên chuẩn bị số liệu đo được từ các quy trình tự động hóa của mình."
+  },
+  {
+   "loai": "tin",
+   "so": 7,
+   "tieu_de": "Thế độc tôn của Nvidia suy yếu",
+   "y_chinh": [
+    "Google, Meta làm chip riêng",
+    "Microsoft đa dạng nguồn cung",
+    "Cổ phiếu giảm, điều tra tại Mỹ"
+   ],
+   "nhan": "AI",
+   "uu_tien": false,
+   "nguon": "VnExpress theo Reuters, 00:05 31/12",
+   "loi": "Tin thứ bảy, cũng theo Reuters. Thế thống lĩnh của Nvidia đang yếu đi khi Google, Meta tự phát triển chip, Microsoft đa dạng hóa nguồn cung, và cổ phiếu Nvidia chịu áp lực từ các cuộc điều tra ở Mỹ. Cạnh tranh chip mạnh hơn thường kéo giá dịch vụ trí tuệ nhân tạo xuống, có lợi cho các công cụ giáo dục mà trường anh có thể dùng trong năm tới."
+  },
+  {
+   "loai": "tin",
+   "so": 8,
+   "tieu_de": "TikTok: 50+ thiết lập an toàn cho tuổi teen",
+   "y_chinh": [
+    "13–15 tuổi: chỉ bạn bè bình luận",
+    "Nhắn tin từ 16, LIVE từ 18 tuổi",
+    "Family Pairing cho phụ huynh"
+   ],
+   "nhan": "AI",
+   "uu_tien": false,
+   "nguon": "Tuổi Trẻ, 11:08 30/12",
+   "loi": "Tin thứ tám. TikTok có hơn năm mươi thiết lập an toàn cho tài khoản thanh thiếu niên, như giới hạn sáu mươi phút mỗi ngày, người mười ba đến mười lăm tuổi chỉ nhận bình luận từ bạn bè, nhắn tin từ mười sáu tuổi và phát trực tiếp từ mười tám tuổi, cùng tính năng Gia đình thông minh cho phụ huynh. Đây là chất liệu sẵn cho bài học công dân số trong môn Thiết kế và cho buổi chia sẻ với phụ huynh."
+  },
+  {
+   "loai": "tin",
+   "so": 9,
+   "tieu_de": "Mỹ tập kích Cuba, thế giới phản ứng",
+   "y_chinh": [
+    "SOUTHCOM tập kích Havana sáng 28/12",
+    "LHQ, Nga, Trung Quốc, Pháp lên án",
+    "Việt Nam kêu gọi chấm dứt"
+   ],
+   "nhan": "WORLD",
+   "uu_tien": false,
+   "nguon": "VnExpress, 21:54 30/12",
+   "loi": "Tin thứ chín. Sau cuộc tập kích của quân đội Mỹ vào thủ đô La Ha-ba-na của Cuba sáng hai mươi tám tháng mười hai, Chủ tịch Cuba tuyên bố nước này không đầu hàng. Liên Hợp Quốc, Nga, Trung Quốc và Pháp lên án cuộc tấn công, Việt Nam kêu gọi chấm dứt ngay các hoạt động quân sự nhắm vào Cuba. Căng thẳng địa chính trị có thể làm giá năng lượng và vé máy bay biến động, cần tính khi chốt chi phí chuyến học tập Nhật Bản năm hai nghìn không trăm hai mươi bảy."
+  },
+  {
+   "loai": "tin",
+   "so": 10,
+   "tieu_de": "Nga tập kích lớn trước ngừng bắn năm mới",
+   "y_chinh": [
+    "Ngừng bắn 48 giờ từ 4h01 ngày 31/12",
+    "Hơn 50 tên lửa, ~350 UAV",
+    "Kryvyi Rih, Kharkov mất điện"
+   ],
+   "nhan": "WORLD",
+   "uu_tien": false,
+   "nguon": "VnExpress, 18:35 30/12",
+   "loi": "Tin thứ mười. Ngay trước lệnh ngừng bắn năm mới bốn mươi tám giờ do Mỹ làm trung gian, có hiệu lực từ bốn giờ một phút sáng nay, Nga phóng hơn năm mươi tên lửa và khoảng ba trăm năm mươi thiết bị bay không người lái vào hạ tầng năng lượng Ukraine. Hai thành phố Kryvyi Rih và Kharkov mất điện toàn bộ. Tin này ít ảnh hưởng trực tiếp, nhưng là bối cảnh tốt cho các tiết thảo luận về hệ thống và năng lượng trong chương trình."
+  },
+  {
+   "loai": "hanh-dong",
+   "so": null,
+   "tieu_de": "3 việc nên làm",
+   "y_chinh": [
+    "EXECUTE: Bảng tổng hợp quy đổi IELTS/SAT 2027 cho tư vấn đại học",
+    "DELEGATE: GV ICT dạy bài an toàn TikTok + thư nhập học giả",
+    "DELETE: Bỏ so sánh thủ công từng trường; dùng script tự động"
+   ],
+   "nhan": "",
+   "uu_tien": false,
+   "nguon": "",
+   "loi": "Ba việc gợi ý cho anh. Một, thực hiện: lập một bảng tổng hợp quy đổi IELTS và SAT năm hai nghìn không trăm hai mươi bảy của các đại học lớn để dùng trong tư vấn hướng nghiệp. Hai, giao việc: nhờ giáo viên tin học dạy một bài về thiết lập an toàn trên TikTok và cảnh giác với thư nhập học du học giả. Ba, loại bỏ: thôi so sánh thủ công từng trường, thay bằng một đoạn mã tự động thu thập và cập nhật bảng."
+  },
+  {
+   "loai": "ket",
+   "so": null,
+   "tieu_de": "Chúc anh ngày cuối năm hiệu quả",
+   "y_chinh": [
+    "Hẹn gặp lại sáng 1/1/2027",
+    "Chúc mừng năm mới"
+   ],
+   "nhan": "",
+   "uu_tien": false,
+   "nguon": "",
+   "loi": "Đó là bản tin sáng nay. Chúc anh Hieu một ngày cuối năm thật nhẹ nhàng và hiệu quả. Hẹn gặp lại anh vào sáng mai, ngày đầu tiên của năm hai nghìn không trăm hai mươi bảy."
+  }
+ ]
+}
