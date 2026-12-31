@@ -1,0 +1,186 @@
+{
+ "ngay": "2027-01-01",
+ "slides": [
+  {
+   "loai": "mo-dau",
+   "so": null,
+   "tieu_de": "Chào buổi sáng – 01/01/2027",
+   "y_chinh": [
+    "Chúc mừng năm mới 2027",
+    "10 tin đáng chú ý cho công việc",
+    "Hôm nay nghỉ lễ, tin 24 giờ khá ít: một số tin từ 25–28/12"
+   ],
+   "nhan": "",
+   "uu_tien": false,
+   "nguon": "",
+   "loi": "Chào buổi sáng anh Hieu, chúc anh một năm mới hai nghìn không trăm hai mươi bảy thật khỏe và nhiều thành công. Hôm nay là ngày đầu năm, nghỉ lễ nên tin mới trong hai mươi bốn giờ qua khá ít. Vì vậy em có dùng thêm một số tin từ ngày hai mươi lăm đến hai mươi tám tháng mười hai, và sẽ nói rõ ngày đăng. Mình bắt đầu nhé."
+  },
+  {
+   "loai": "tin",
+   "so": 1,
+   "tieu_de": "Lương tối thiểu vùng tăng từ hôm nay",
+   "y_chinh": [
+    "Nghị định 399/2026 có hiệu lực 1/1/2027",
+    "Tăng 310.000–390.000 đồng/tháng tùy vùng",
+    "Vùng I theo giờ: 25.500 → 27.400 đồng"
+   ],
+   "nhan": "ECO",
+   "uu_tien": true,
+   "nguon": "VOV, 03/11/2026 (hiệu lực hôm nay)",
+   "loi": "Tin thứ nhất. Từ hôm nay, mức lương tối thiểu vùng chính thức tăng theo Nghị định ba trăm chín mươi chín năm hai nghìn không trăm hai mươi sáu, thêm từ ba trăm mười nghìn đến ba trăm chín mươi nghìn đồng mỗi tháng tùy vùng. Lương tối thiểu theo giờ của vùng một tăng từ hai mươi lăm nghìn năm trăm lên hai mươi bảy nghìn bốn trăm đồng. Với anh, đây là mốc để nhà trường rà lại chi phí nhân sự hỗ trợ và giáo viên bán thời gian trong ngân sách năm học tới."
+  },
+  {
+   "loai": "tin",
+   "so": 2,
+   "tieu_de": "TP.HCM: thí sinh lớp 10 năm 2027 tăng mạnh",
+   "y_chinh": [
+    "Khoảng 186.000 thí sinh, tăng 35.000",
+    "Tỉ lệ đáp ứng công lập có thể giảm 89% → 72%",
+    "Áp lực lớn ở khu vực Bình Dương cũ"
+   ],
+   "nhan": "MOET",
+   "uu_tien": true,
+   "nguon": "Sài Gòn Giải Phóng, 28/12/2026",
+   "loi": "Tin thứ hai, theo báo Sài Gòn Giải Phóng ngày hai mươi tám tháng mười hai. Năm hai nghìn không trăm hai mươi bảy, Thành phố Hồ Chí Minh dự kiến có khoảng một trăm tám mươi sáu nghìn thí sinh thi vào lớp mười, tăng khoảng ba mươi lăm nghìn em. Nếu giữ chỉ tiêu cũ, tỉ lệ đáp ứng của trường công lập có thể giảm từ tám mươi chín phần trăm xuống khoảng bảy mươi hai phần trăm. Với trường tư như Tesla, đây là cơ hội tuyển sinh lớp mười và lớp chín chuyển tiếp, nếu thông điệp về lộ trình M Y P sang D P đủ rõ ràng."
+  },
+  {
+   "loai": "tin",
+   "so": 3,
+   "tieu_de": "Thêm lối đi sau THCS: trung học nghề",
+   "y_chinh": [
+    "Tư vấn tại khoảng 400 trường THCS",
+    "Từ 28/12/2026 đến 10/5/2027",
+    "Trung học nghề tương đương THPT"
+   ],
+   "nhan": "MOET",
+   "uu_tien": false,
+   "nguon": "Sài Gòn Giải Phóng, 28/12/2026",
+   "loi": "Tin thứ ba. Sở Giáo dục và Đào tạo Thành phố Hồ Chí Minh khai mạc chương trình tuyển sinh và hướng nghiệp cho học sinh sau trung học cơ sở, tư vấn trực tiếp tại khoảng bốn trăm trường, kéo dài đến ngày mười tháng năm. Điểm mới là học sinh có thể chọn bậc trung học nghề, tương đương trung học phổ thông. Phụ huynh sẽ so sánh nhiều lối đi hơn, nên phần hướng nghiệp và dự án cá nhân ở lớp mười của M Y P là điểm mạnh anh nên giới thiệu rõ hơn."
+  },
+  {
+   "loai": "tin",
+   "so": 4,
+   "tieu_de": "Bộ GD&ĐT công bố 10 kết quả nổi bật 2026",
+   "y_chinh": [
+    "Đưa nội dung AI vào chương trình phổ thông",
+    "Số hóa 99% dữ liệu người học",
+    "Một bộ SGK dùng thống nhất từ 2026–2027"
+   ],
+   "nhan": "MOET",
+   "uu_tien": true,
+   "nguon": "Giáo dục Việt Nam, 26/12/2026",
+   "loi": "Tin thứ tư. Bộ Giáo dục và Đào tạo công bố mười kết quả nổi bật của năm hai nghìn không trăm hai mươi sáu. Trong đó có việc đưa nội dung trí tuệ nhân tạo vào chương trình phổ thông, số hóa chín mươi chín phần trăm dữ liệu người học và tám mươi lăm triệu văn bằng, chứng chỉ, cùng việc dùng thống nhất một bộ sách giáo khoa trên cả nước. Trong sáu đến mười hai tháng tới, trường có chương trình quốc tế sẽ cần cho thấy cách mình đáp ứng phần trí tuệ nhân tạo và dữ liệu số theo yêu cầu của Bộ, đây đúng là thế mạnh của anh."
+  },
+  {
+   "loai": "tin",
+   "so": 5,
+   "tieu_de": "Dạy thêm ngoài trường: xã sẽ kiểm tra từ 6/2/2027",
+   "y_chinh": [
+    "Thông tư 114/2026 sửa Thông tư 29/2024",
+    "UBND xã theo dõi giờ làm thêm",
+    "Mức thông thường: 200 giờ/năm"
+   ],
+   "nhan": "MOET",
+   "uu_tien": false,
+   "nguon": "Giáo dục Việt Nam, 26/12/2026",
+   "loi": "Tin thứ năm. Từ ngày sáu tháng hai năm hai nghìn không trăm hai mươi bảy, Thông tư một trăm mười bốn của Bộ Giáo dục và Đào tạo yêu cầu Ủy ban nhân dân cấp xã theo dõi, kiểm tra thời giờ làm thêm của người dạy thêm ngoài nhà trường, với mức thông thường hai trăm giờ mỗi năm. Quy định nhắm vào giáo viên công lập, nhưng các trường tư nên rà lại chính sách dạy thêm của giáo viên mình để tránh rủi ro."
+  },
+  {
+   "loai": "tin",
+   "so": 6,
+   "tieu_de": "TP.HCM: nghỉ Tết từ 1/2 đến 10/2/2027",
+   "y_chinh": [
+    "Từ 25 tháng Chạp đến mùng 5 Tết",
+    "Trường được tự điều chỉnh",
+    "Bảo đảm tối thiểu 35 tuần học"
+   ],
+   "nhan": "MOET",
+   "uu_tien": false,
+   "nguon": "Sài Gòn Giải Phóng, 21/12/2026",
+   "loi": "Tin thứ sáu, đăng từ ngày hai mươi mốt tháng mười hai, nhắc lại vì liên quan lịch học kỳ hai. Học sinh và giáo viên Thành phố Hồ Chí Minh nghỉ Tết Đinh Mùi từ ngày một đến hết ngày mười tháng hai. Mỗi trường được tự điều chỉnh nhưng phải bảo đảm tối thiểu ba mươi lăm tuần học. Đây là lúc tốt để chốt lịch đánh giá và hạn nộp bài học kỳ hai trên Toddle, tránh dồn vào tuần trước Tết."
+  },
+  {
+   "loai": "tin",
+   "so": 7,
+   "tieu_de": "OpenAI ra chứng chỉ AI cho giáo viên K–12",
+   "y_chinh": [
+    "Khóa chứng chỉ đầu tiên cho giáo viên",
+    "Thêm bảo vệ người dùng dưới 18 tuổi",
+    "Tài liệu về năng lực AI"
+   ],
+   "nhan": "AI",
+   "uu_tien": true,
+   "nguon": "EdTech Innovation Hub, tổng hợp tháng 12",
+   "loi": "Tin thứ bảy, theo bản tổng hợp tháng mười hai của EdTech Innovation Hub. OpenAI ra mắt các khóa chứng chỉ đầu tiên cho sinh viên, người đi làm và giáo viên phổ thông, đồng thời bổ sung bảo vệ cho người dùng dưới mười tám tuổi và tài liệu về năng lực trí tuệ nhân tạo. Anh có thể dùng các chứng chỉ kiểu này làm một phần lộ trình bồi dưỡng giáo viên về trí tuệ nhân tạo trong năm học tới, thay vì tự soạn từ đầu."
+  },
+  {
+   "loai": "tin",
+   "so": 8,
+   "tieu_de": "Trường học chưa sẵn sàng trước tấn công mạng",
+   "y_chinh": [
+    "Báo cáo của Action1",
+    "Nhiều trường thiếu chuẩn bị trước ransomware",
+    "Rủi ro tăng do tấn công dùng AI"
+   ],
+   "nhan": "AI",
+   "uu_tien": false,
+   "nguon": "EdTech Innovation Hub, tổng hợp tháng 12",
+   "loi": "Tin thứ tám, cùng nguồn. Một báo cáo của công ty Action1 cho thấy nhiều trường học chưa sẵn sàng trước mã độc tống tiền và các vụ tấn công mạng có dùng trí tuệ nhân tạo. Tin này mới thấy từ một nguồn. Với vai trò điều phối, anh nên xem lại quyền truy cập Toddle và dữ liệu học sinh trước học kỳ hai."
+  },
+  {
+   "loai": "tin",
+   "so": 9,
+   "tieu_de": "Mỹ không kích cơ sở quân sự ở Havana",
+   "y_chinh": [
+    "Tổng thống Trump tuyên bố tấn công Cuba",
+    "Mỹ nói sẽ không đánh thêm nếu Cuba không đáp trả",
+    "Cuba khẳng định bảo vệ chủ quyền"
+   ],
+   "nhan": "WORLD",
+   "uu_tien": false,
+   "nguon": "VTC News dẫn CNN, Reuters, 28/12/2026",
+   "loi": "Tin thứ chín, tin thế giới ngày hai mươi tám tháng mười hai. Theo VTC News dẫn CNN và Reuters, Tổng thống Mỹ Donald Trump cho biết Mỹ đã không kích một cơ sở quân sự và xưởng đóng tàu ở cảng Havana của Cuba. Phía Mỹ nói sẽ không tấn công thêm nếu Cuba không đáp trả, còn Cuba khẳng định sẽ bảo vệ chủ quyền. Ảnh hưởng trực tiếp tới công việc của anh là thấp, chủ yếu qua giá dầu và tâm lý thị trường."
+  },
+  {
+   "loai": "tin",
+   "so": 10,
+   "tieu_de": "Ngân hàng trung ương lớn tăng lãi suất",
+   "y_chinh": [
+    "Fed, ECB, BoJ, BoC cùng tăng trong tháng 12",
+    "Lạm phát khu vực euro tháng 10 lên 4%",
+    "Kinh tế toàn cầu chậm lại, phân hóa"
+   ],
+   "nhan": "ECO",
+   "uu_tien": false,
+   "nguon": "Vietnam+ (TTXVN), 25/12/2026",
+   "loi": "Tin thứ mười. Theo Thông tấn xã Việt Nam, trong tháng mười hai nhiều ngân hàng trung ương lớn như Cục Dự trữ Liên bang Mỹ, Ngân hàng Trung ương châu Âu và Ngân hàng Nhật Bản đã tăng lãi suất, khi lạm phát khu vực đồng euro tháng mười lên bốn phần trăm. Lãi suất cao hơn có thể làm phụ huynh cân nhắc học phí kỹ hơn trong mùa tuyển sinh, nên giá trị học thuật cần được chứng minh bằng số liệu."
+  },
+  {
+   "loai": "hanh-dong",
+   "so": null,
+   "tieu_de": "3 việc nên làm",
+   "y_chinh": [
+    "EXECUTE: 1 trang đề xuất tuyển sinh lớp 9–10 dựa trên số liệu 186.000 thí sinh",
+    "DELEGATE: nhờ nhân sự rà lương theo mức tối thiểu vùng mới",
+    "DELETE: không cần theo dõi tin Cuba hằng ngày"
+   ],
+   "nhan": "",
+   "uu_tien": false,
+   "nguon": "",
+   "loi": "Ba việc em gợi ý. Thứ nhất, thực hiện: soạn một trang đề xuất tuyển sinh lớp chín và lớp mười, dùng số liệu một trăm tám mươi sáu nghìn thí sinh để trình Ban Giám hiệu. Thứ hai, giao việc: nhờ bộ phận nhân sự rà lại lương theo mức tối thiểu vùng mới từ hôm nay. Thứ ba, bỏ qua: không cần theo dõi tin Cuba hằng ngày, vì ảnh hưởng tới công việc của anh rất thấp."
+  },
+  {
+   "loai": "ket",
+   "so": null,
+   "tieu_de": "Chúc anh năm mới 2027",
+   "y_chinh": [
+    "Không có tin IB mới trong 24 giờ qua",
+    "Hẹn gặp anh sáng mai"
+   ],
+   "nhan": "",
+   "uu_tien": false,
+   "nguon": "",
+   "loi": "Hôm nay không có tin mới về I B trong hai mươi bốn giờ qua. Chúc anh một ngày đầu năm thật thư thả bên gia đình. Hẹn gặp anh sáng mai."
+  }
+ ]
+}

@@ -1,5 +1,22 @@
 [
   {
+    "date": "2027-01-01",
+    "label": "01/01/2027",
+    "file": "videos/2027-01-01.mp4",
+    "titles": [
+      "Lương tối thiểu vùng tăng từ hôm nay",
+      "TP.HCM: thí sinh lớp 10 năm 2027 tăng mạnh",
+      "Thêm lối đi sau THCS: trung học nghề",
+      "Bộ GD&ĐT công bố 10 kết quả nổi bật 2026",
+      "Dạy thêm ngoài trường: xã sẽ kiểm tra từ 6/2/2027",
+      "TP.HCM: nghỉ Tết từ 1/2 đến 10/2/2027",
+      "OpenAI ra chứng chỉ AI cho giáo viên K–12",
+      "Trường học chưa sẵn sàng trước tấn công mạng",
+      "Mỹ không kích cơ sở quân sự ở Havana",
+      "Ngân hàng trung ương lớn tăng lãi suất"
+    ]
+  },
+  {
     "date": "2026-12-31",
     "label": "31/12/2026",
     "file": "videos/2026-12-31.mp4",
