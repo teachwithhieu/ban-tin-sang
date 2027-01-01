@@ -1,0 +1,186 @@
+{
+ "ngay": "2027-01-02",
+ "slides": [
+  {
+   "loai": "mo-dau",
+   "so": null,
+   "tieu_de": "Chào buổi sáng – Thứ Bảy 02/01/2027",
+   "y_chinh": [
+    "10 tin cho công việc MYP Coordinator",
+    "Tin 24 giờ qua ít do nghỉ Tết Dương lịch",
+    "Có dùng tin từ 17–28/12 còn giá trị"
+   ],
+   "nhan": "",
+   "uu_tien": false,
+   "nguon": "",
+   "loi": "Chào buổi sáng anh Hieu. Hôm nay là thứ Bảy, ngày hai tháng một năm hai nghìn không trăm hai mươi bảy. Vì đang nghỉ Tết Dương lịch nên tin trong hai mươi bốn giờ qua khá ít, em có dùng thêm một số tin từ ngày mười bảy đến hai mươi tám tháng mười hai vẫn còn giá trị. Mời anh nghe mười tin quan trọng nhất cho công việc của anh."
+  },
+  {
+   "loai": "tin",
+   "so": 1,
+   "tieu_de": "Quy chế thi tốt nghiệp THPT 2027 phải ban hành trong tháng 1",
+   "y_chinh": [
+    "Phó Thủ tướng: chính sách thi cử phải ổn định",
+    "Quy chế thi 2027 ban hành tháng 1/2027",
+    "Địa phương chuẩn bị tuyển sinh lớp 10 theo quy định mới"
+   ],
+   "nhan": "MOET",
+   "uu_tien": true,
+   "nguon": "SGGP, 24/12/2026 13:46",
+   "loi": "Tin một. Tại hội nghị tổng kết ngành giáo dục, Phó Thủ tướng Lê Tiến Châu yêu cầu chính sách thi cử phải ổn định, và quy chế thi tốt nghiệp trung học phổ thông năm hai nghìn không trăm hai mươi bảy phải ban hành ngay trong tháng một. Các địa phương cũng phải chuẩn bị tuyển sinh lớp mười theo quy định mới. Với anh, đây là mốc để rà lại lộ trình học sinh lớp mười và mười hai song song chương trình Bộ và chương trình IB trong sáu tháng tới."
+  },
+  {
+   "loai": "tin",
+   "so": 2,
+   "tieu_de": "Năm 2027 rà soát hơn 1 triệu giáo viên để xếp bậc lương",
+   "y_chinh": [
+    "Chuyển từ hạng chức danh sang bậc theo vị trí việc làm",
+    "Bậc 4 tối đa 50% ở phổ thông",
+    "Có thể lên hoặc xuống bậc theo đánh giá thực tế"
+   ],
+   "nhan": "MOET",
+   "uu_tien": true,
+   "nguon": "Tiền Phong, 17/12/2026 14:26",
+   "loi": "Tin hai. Theo Cục Nhà giáo và Cán bộ quản lý giáo dục, năm nay hơn một triệu giáo viên sẽ được rà soát để xếp bậc theo vị trí việc làm, làm căn cứ trả lương. Bậc bốn ở phổ thông không quá năm mươi phần trăm, và việc xếp bậc có thể lên hoặc xuống theo đánh giá thực tế. Khung đánh giá dựa trên kết quả công việc này sẽ ảnh hưởng mặt bằng lương giáo viên công lập, từ đó tác động đến việc tuyển và giữ giáo viên ở trường tư."
+  },
+  {
+   "loai": "tin",
+   "so": 3,
+   "tieu_de": "Nhiều chính sách kinh tế, thuế có hiệu lực từ 1/1/2027",
+   "y_chinh": [
+    "Thuế VAT 8% hết hạn, nhiều mặt hàng về 10%",
+    "Lương tối thiểu vùng I khoảng 5,7 triệu đồng",
+    "Cấm nhập khẩu điện thoại, máy tính đã qua sử dụng"
+   ],
+   "nhan": "ECO",
+   "uu_tien": true,
+   "nguon": "VietnamPlus, 27/12/2026 09:08",
+   "loi": "Tin ba. Từ ngày một tháng một năm hai nghìn không trăm hai mươi bảy, mức giảm thuế giá trị gia tăng từ mười xuống tám phần trăm hết hạn, nên nhiều hàng hóa và dịch vụ trở lại mức mười phần trăm nếu không có văn bản gia hạn. Lương tối thiểu vùng một tăng lên khoảng năm triệu bảy trăm nghìn đồng một tháng. Ngoài ra cấm nhập khẩu điện thoại và máy tính đã qua sử dụng. Anh nên lưu ý khi lập dự toán mua thiết bị cho phòng máy và robot học kỳ hai."
+  },
+  {
+   "loai": "tin",
+   "so": 4,
+   "tieu_de": "TP.HCM: học sinh chương trình tích hợp, quốc tế không kiểm tra theo đề chung",
+   "y_chinh": [
+    "Áp dụng cho kiểm tra cuối học kỳ I lớp 5, 9, 12",
+    "Có hướng dẫn riêng cho nhóm này",
+    "Nguồn chưa ghi rõ giờ đăng"
+   ],
+   "nhan": "IB",
+   "uu_tien": true,
+   "nguon": "Báo Sài Gòn Giải Phóng (tháng 12/2026)",
+   "loi": "Tin bốn. Sở Giáo dục và Đào tạo Thành phố Hồ Chí Minh thông báo học sinh chương trình tiếng Anh tích hợp và chương trình quốc tế không tham gia kiểm tra cuối học kỳ một theo đề chung của lớp năm, lớp chín và lớp mười hai, mà có hướng dẫn riêng. Tin này em chỉ thấy trên một nguồn và chưa rõ giờ đăng. Đây là cơ sở để anh giữ thiết kế đánh giá theo tiêu chí IB, đồng thời lưu văn bản để đối chiếu khi Sở kiểm tra."
+  },
+  {
+   "loai": "tin",
+   "so": 5,
+   "tieu_de": "Tuyển sinh sau THCS 2027: thêm hệ trung học nghề, tăng 35.000 học sinh",
+   "y_chinh": [
+    "Tư vấn tại khoảng 400 trường THCS đến 10/5/2027",
+    "Trung học nghề tương đương THPT là điểm mới",
+    "Dự kiến tăng khoảng 35.000 học sinh sau THCS"
+   ],
+   "nhan": "MOET",
+   "uu_tien": false,
+   "nguon": "SGGP, 28/12/2026 15:15",
+   "loi": "Tin năm. Thành phố Hồ Chí Minh khai mạc chương trình tuyển sinh và hướng nghiệp cho học sinh sau trung học cơ sở, kéo dài đến ngày mười tháng năm. Điểm mới là hệ trung học nghề tương đương trung học phổ thông. Số học sinh sau trung học cơ sở năm nay dự kiến tăng khoảng ba mươi lăm nghìn em. Áp lực chỗ học công lập lớn hơn là cơ hội tuyển sinh cho trường tư, và là lúc tốt để trường anh giới thiệu lộ trình MYP lên DP."
+  },
+  {
+   "loai": "tin",
+   "so": 6,
+   "tieu_de": "11.151 giáo viên tiếng Anh chưa đạt chuẩn; tiếng Anh bắt buộc từ lớp 1",
+   "y_chinh": [
+    "Khoảng 18,2% giáo viên tiếng Anh chưa đạt chuẩn",
+    "Lớp 1 học 70 tiết/năm từ 2028–2029",
+    "708 giáo viên đang dạy môn khác bằng tiếng Anh"
+   ],
+   "nhan": "MOET",
+   "uu_tien": false,
+   "nguon": "Hocmai Hướng nghiệp, 24/12/2026 (một nguồn)",
+   "loi": "Tin sáu. Theo số liệu được đưa tin, cả nước có hơn mười một nghìn giáo viên tiếng Anh, khoảng mười tám phần trăm, chưa đạt chuẩn năng lực ngoại ngữ. Tiếng Anh sẽ bắt buộc từ lớp một, bắt đầu từ năm học hai nghìn không trăm hai mươi tám đến hai nghìn không trăm hai mươi chín. Tin này em chỉ thấy trên một nguồn. Giáo viên dạy môn khác bằng tiếng Anh sẽ được săn đón hơn, nên trường anh cần tính trước chuyện giữ chân đội ngũ song ngữ."
+  },
+  {
+   "loai": "tin",
+   "so": 7,
+   "tieu_de": "Bộ GD&ĐT: 10 kết quả nổi bật 2026, số hóa dữ liệu đạt 99%",
+   "y_chinh": [
+    "STEM chiếm 33,6% tuyển sinh đại học",
+    "Số hóa dữ liệu người học đạt 99%",
+    "2027: tiếp tục rà soát giảm tải chương trình 2018"
+   ],
+   "nhan": "MOET",
+   "uu_tien": false,
+   "nguon": "Tuổi Trẻ, 25/12/2026 15:27",
+   "loi": "Tin bảy. Bộ Giáo dục và Đào tạo công bố mười kết quả nổi bật năm hai nghìn không trăm hai mươi sáu. Trong đó ngành STEM chiếm ba mươi ba phẩy sáu phần trăm tuyển sinh đại học, và dữ liệu người học đã số hóa chín mươi chín phần trăm với ba nền tảng số quốc gia. Năm nay Bộ tiếp tục rà soát để giảm tải chương trình hai nghìn không trăm mười tám. Xu hướng STEM và dữ liệu số củng cố giá trị chương trình robot và Thiết kế số mà anh đang dẫn."
+  },
+  {
+   "loai": "tin",
+   "so": 8,
+   "tieu_de": "IB mở rộng khóa Systems Transformation trong DP",
+   "y_chinh": [
+    "Khóa 300 giờ, tính bằng 2 môn DP",
+    "Thí điểm thêm khoảng 20 trường năm 2028",
+    "Dự kiến triển khai toàn cầu năm 2030"
+   ],
+   "nhan": "IB",
+   "uu_tien": false,
+   "nguon": "ibo.org, 28/5/2026 (cập nhật 13/7/2026)",
+   "loi": "Tin tám. Đây là tin cũ hơn nhưng quan trọng cho định hướng của anh. Tổ chức IB đã duyệt giai đoạn tiếp theo của khóa Systems Transformation, một khóa ba trăm giờ tính bằng hai môn trong chương trình DP, học xuyên môn qua dự án giải quyết vấn đề cộng đồng. IB sẽ thí điểm thêm khoảng hai mươi trường vào năm hai nghìn không trăm hai mươi tám. Các dự án liên môn MYP và robot của anh là nền tảng tốt nếu trường muốn đăng ký thí điểm."
+  },
+  {
+   "loai": "tin",
+   "so": 9,
+   "tieu_de": "TP.HCM: học sinh nghỉ Tết từ 1/2 đến hết 10/2/2027",
+   "y_chinh": [
+    "Nghỉ 10 ngày, từ 25 tháng Chạp đến mùng 5 Tết",
+    "Trường được điều chỉnh nhưng đủ 35 tuần",
+    "Áp dụng mầm non, phổ thông, GDTX"
+   ],
+   "nhan": "MOET",
+   "uu_tien": false,
+   "nguon": "SGGP, 21/12/2026 15:18",
+   "loi": "Tin chín. Sở Giáo dục và Đào tạo Thành phố Hồ Chí Minh cho học sinh nghỉ Tết Nguyên đán từ ngày một tháng hai đến hết ngày mười tháng hai năm hai nghìn không trăm hai mươi bảy, tức mười ngày. Các trường được điều chỉnh nhưng phải đảm bảo đủ ba mươi lăm tuần. Anh nên chốt sớm lịch đánh giá tổng kết và dự giờ học kỳ hai quanh mốc này."
+  },
+  {
+   "loai": "tin",
+   "so": 10,
+   "tieu_de": "Mỹ gây sức ép lên Cuba; Trump nói chưa tấn công Iran",
+   "y_chinh": [
+    "Trump không loại trừ đưa quân tới Cuba",
+    "Mỹ tăng quân tại Guantanamo để diễn tập",
+    "Trump: tấn công Iran chưa sắp xảy ra"
+   ],
+   "nhan": "WORLD",
+   "uu_tien": false,
+   "nguon": "Yahoo News bản tin 1/1/2027; WLRN 22/12/2026",
+   "loi": "Tin mười. Theo bản tin quốc tế ngày một tháng một, Tổng thống Trump không loại trừ việc đưa quân tới Cuba, và nói các cuộc tấn công Iran chưa sắp xảy ra. Trước đó Mỹ đã tăng quân tại căn cứ Guantanamo để diễn tập. Căng thẳng địa chính trị có thể đẩy giá dầu và tỷ giá, ảnh hưởng chi phí chuyến đi học tập Nhật Bản năm nay mà anh đang lên kế hoạch."
+  },
+  {
+   "loai": "hanh-dong",
+   "so": null,
+   "tieu_de": "3 việc nên làm",
+   "y_chinh": [
+    "EXECUTE: theo dõi quy chế thi TN 2027, lập bảng đối chiếu MOET–IB",
+    "DELEGATE: nhờ kế toán tính tác động VAT 10% và lương tối thiểu mới",
+    "DELETE: bỏ theo dõi chi tiết tin thế giới, chỉ xem tác động tỷ giá"
+   ],
+   "nhan": "",
+   "uu_tien": false,
+   "nguon": "",
+   "loi": "Ba việc em gợi ý. Một, thực hiện: theo dõi quy chế thi tốt nghiệp năm hai nghìn không trăm hai mươi bảy trong tháng này, và lập bảng đối chiếu giữa yêu cầu của Bộ với đánh giá IB. Hai, giao việc: nhờ kế toán tính tác động của thuế giá trị gia tăng mười phần trăm và lương tối thiểu vùng mới lên ngân sách thiết bị. Ba, bỏ qua: không cần theo dõi chi tiết tin thế giới, chỉ cần để ý tác động lên tỷ giá và chi phí chuyến đi."
+  },
+  {
+   "loai": "ket",
+   "so": null,
+   "tieu_de": "Chúc anh cuối tuần vui vẻ",
+   "y_chinh": [
+    "Bản tin tiếp theo: 6:30 sáng mai",
+    "Nghỉ ngơi tốt dịp đầu năm"
+   ],
+   "nhan": "",
+   "uu_tien": false,
+   "nguon": "",
+   "loi": "Bản tin sáng nay đến đây là hết. Chúc anh Hieu một ngày thứ Bảy đầu năm thật thư thả và nhiều năng lượng. Hẹn gặp anh sáng mai."
+  }
+ ]
+}
